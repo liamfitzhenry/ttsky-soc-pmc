@@ -12,8 +12,10 @@ module tt_um_soc_pmc (
     input  wire       clk,
     input  wire       rst_n
 );
-
-    localparam TICK_BITS = 10;   // energy tick = one pulse every 2^10 clocks
+    wire _unused = &{ena, uio_in[3], uio_in[7], 1'b0};
+    // Energy tick: 2^16 = 65,536 clocks, taken as 1 ms. One count is then
+    // ~1 nJ, so energy_acc stores the running total in nJ.
+    localparam TICK_BITS = 16;
 
     // ---------------- input synchronisers (SPI pins are synced in spi_slave) ----------------
     wire pg_a, pg_b, pg_c, therm_warn_n, therm_crit_n, oc_n, vreg_ack, fault_clr, pwr_req;

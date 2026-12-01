@@ -21,7 +21,9 @@ module tb_soc_full;
 
     wire pg_a, pg_b, pg_c;
     wire [7:0] ui_in  = {fault_clr, vreg_ack, oc_n, crit_n, warn_n, pg_c, pg_b, pg_a};
-    wire [7:0] uio_in = {1'b0, perf_req[1], perf_req[0], pwr_req, 4'b0000};
+    // SPI pins: CS_N idle high. SCK and MOSI are driven by spi_xfer.
+    reg spi_cs_n = 1'b1, spi_sck = 1'b0, spi_mosi = 1'b0;
+    wire [7:0] uio_in = {1'b0, perf_req[1], perf_req[0], pwr_req, 1'b0, spi_mosi, spi_sck, spi_cs_n};
     wire [7:0] uo_out, uio_out, uio_oe;
 
     integer errors = 0;
@@ -183,6 +185,30 @@ module tb_soc_full;
         end
     endtask
 
+    // one 16-bit SPI frame (mode 0, MSB first). Read data comes back in rd.
+    reg [7:0] rd;
+    task spi_xfer;
+        input [7:0] hdr;
+        input [7:0] wdata;
+        integer i;
+        begin
+            rd = 8'h00;
+            spi_cs_n = 0;
+            repeat (8) step;
+            for (i = 0; i < 16; i = i + 1) begin
+                spi_mosi = (i < 8) ? hdr[7-i] : wdata[15-i];
+                repeat (8) step;
+                if (i >= 8) rd[15-i] = uio_out[3];
+                spi_sck = 1;
+                repeat (8) step;
+                spi_sck = 0;
+            end
+            repeat (8) step;
+            spi_cs_n = 1;
+            repeat (8) step;
+        end
+    endtask
+
     initial begin
         $dumpfile("tb_soc_full.vcd");
         $dumpvars(0, tb_soc_full);
@@ -193,7 +219,7 @@ module tb_soc_full;
         repeat (5) step;
         rst_n = 1;
         repeat (3) step;
-        check(uio_oe === 8'b1000_1000, "uio_oe: only bits 7 and 3 are outputs");
+        check(uio_oe === 8'b1000_0000, "uio_oe: only THROTTLED drives while CS is idle");
         check((uo_out & 8'b1101_1111) === 8'b0000_0000, "outputs idle after reset");
 
         // ---- 2. bring-up at full performance ----
@@ -206,6 +232,12 @@ module tb_soc_full;
         wait_vid(2'b11, 300, "VID 11 at full performance");
         wait_div(2'b11, 300, "clock at clk/2");
         wait_idle(300, "DVFS idle at 11");
+
+        // SPI: STATUS = RUN (2) at VID 11, no fault -> 0x1A. POWER_L nonzero.
+        spi_xfer(8'h01, 8'h00);
+        check(rd === 8'h1A, "SPI STATUS in RUN at VID 11 = 0x1A");
+        spi_xfer(8'h02, 8'h00);
+        check(rd !== 8'h00, "SPI POWER_L nonzero in RUN");
 
         // ---- 3. performance steps ----
         begin_case("dvfs high (11) -> normal (01)");
@@ -257,6 +289,8 @@ module tb_soc_full;
         wait_fault(400, "voltage timeout gives FAULT");
         check(uo_out[2:0] === 3'b000, "rails off in FAULT");
         check(uo_out[4:3] === 2'b00, "VID 00 in FAULT");
+        spi_xfer(8'h07, 8'h00);
+        check(rd === 8'h04, "FLT_CAUSE = 4 (DVFS timeout)");
 
         vreg_en = 1;
         perf_req = 2'b11;
@@ -273,6 +307,8 @@ module tb_soc_full;
         kill_b = 1;
         wait_fault(100, "PG_B loss gives FAULT");
         check(uo_out[2:0] === 3'b000, "rails off after PG_B loss");
+        spi_xfer(8'h07, 8'h00);
+        check(rd === 8'h01, "FLT_CAUSE = 1 (PG loss)");
         kill_b = 0;
         pwr_req = 0;
         repeat (30) step;
@@ -286,6 +322,10 @@ module tb_soc_full;
         begin_case("overcurrent: fault -> recover");
         oc_n = 0;
         wait_fault(100, "overcurrent gives FAULT");
+        spi_xfer(8'h07, 8'h00);
+        check(rd === 8'h02, "FLT_CAUSE = 2 (overcurrent)");
+        spi_xfer(8'h08, 8'h00);
+        check(rd === 8'h03, "FLT_COUNT = 3 after three faults");
         oc_n = 1;
         pwr_req = 0;
         repeat (30) step;

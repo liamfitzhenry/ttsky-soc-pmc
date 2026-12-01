@@ -48,7 +48,6 @@ module pmc_regs (
     wire [7:0]  flt_count;
 
     wire en_clr   = wr_en && (wr_addr == 7'h0D);
-    wire snap_wr  = wr_en && (wr_addr == 7'h09);
 
     energy_acc u_energy (
         .clk(clk), .rst_n(rst_n), .tick(tick), .power_uw(power_uw),
