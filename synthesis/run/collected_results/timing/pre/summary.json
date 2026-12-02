@@ -1,0 +1,54 @@
+[
+  {
+    "Corner/Group": "Overall",
+    "Hold Worst Slack": "0.0178",
+    "Reg to Reg Paths": "8.0801",
+    "Hold TNS": "0.0000",
+    "Hold Vio Count": "0",
+    "of which reg to reg": "0",
+    "Setup Worst Slack": "8.0801",
+    "Setup TNS": "0.0000",
+    "Setup Vio Count": "0",
+    "Max Cap Violatio\u2026": "1",
+    "Max Slew Violati\u2026": "147"
+  },
+  {
+    "Corner/Group": "nom_tt_025C_1v80",
+    "Hold Worst Slack": "0.1611",
+    "Reg to Reg Paths": "N/A",
+    "Hold TNS": "0.0000",
+    "Hold Vio Count": "0",
+    "of which reg to reg": "0",
+    "Setup Worst Slack": "13.9431",
+    "Setup TNS": "0.0000",
+    "Setup Vio Count": "0",
+    "Max Cap Violatio\u2026": "1",
+    "Max Slew Violati\u2026": "138"
+  },
+  {
+    "Corner/Group": "nom_ss_100C_1v60",
+    "Hold Worst Slack": "0.5474",
+    "Reg to Reg Paths": "8.0801",
+    "Hold TNS": "0.0000",
+    "Hold Vio Count": "0",
+    "of which reg to reg": "0",
+    "Setup Worst Slack": "8.0801",
+    "Setup TNS": "0.0000",
+    "Setup Vio Count": "0",
+    "Max Cap Violatio\u2026": "1",
+    "Max Slew Violati\u2026": "147"
+  },
+  {
+    "Corner/Group": "nom_ff_n40C_1v95",
+    "Hold Worst Slack": "0.0178",
+    "Reg to Reg Paths": "N/A",
+    "Hold TNS": "0.0000",
+    "Hold Vio Count": "0",
+    "of which reg to reg": "0",
+    "Setup Worst Slack": "14.5853",
+    "Setup TNS": "0.0000",
+    "Setup Vio Count": "0",
+    "Max Cap Violatio\u2026": "1",
+    "Max Slew Violati\u2026": "138"
+  }
+]

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "reports": [
+    {
+      "id": "magic_drc",
+      "title": "Magic DRC violations",
+      "tool": "Magic",
+      "source": "63-magic-drc/reports/drc.magic.rpt",
+      "bytes": 107,
+      "truncated": false
+    },
+    {
+      "id": "netgen_lvs",
+      "title": "Netgen LVS comparison",
+      "tool": "Netgen",
+      "source": "67-netgen-lvs/reports/lvs.netgen.rpt",
+      "bytes": 130735,
+      "truncated": false
+    },
+    {
+      "id": "netgen_lvs_log",
+      "title": "Netgen LVS log",
+      "tool": "Netgen",
+      "source": "67-netgen-lvs/netgen-lvs.log",
+      "bytes": 62401,
+      "truncated": false
+    },
+    {
+      "id": "magic_drc_log",
+      "title": "Magic DRC log",
+      "tool": "Magic",
+      "source": "63-magic-drc/magic-drc.log",
+      "bytes": 4379,
+      "truncated": false
+    },
+    {
+      "id": "antenna",
+      "title": "Antenna violations",
+      "tool": "OpenROAD",
+      "source": "47-openroad-checkantennas-1/reports/antenna_summary.rpt",
+      "bytes": 518,
+      "truncated": false
+    },
+    {
+      "id": "sta_summary",
+      "title": "Timing summary, after routing",
+      "tool": "OpenSTA",
+      "source": "56-openroad-stapostpnr/summary.rpt",
+      "bytes": 3904,
+      "truncated": false
+    },
+    {
+      "id": "manufacturability",
+      "title": "Manufacturability summary",
+      "tool": "LibreLane",
+      "source": "73-misc-reportmanufacturability/manufacturability.rpt",
+      "bytes": 58,
+      "truncated": false
+    }
+  ]
+}

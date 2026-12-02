@@ -1,0 +1,42 @@
+{
+  "report": "Power Analysis",
+  "corner": "nom_ss_100C_1v60",
+  "total": {},
+  "breakdown": {
+    "Sequential": {
+      "internal_power_w": 0.0002852892,
+      "switching_power_w": 2.002216e-05,
+      "leakage_power_w": 2.564335e-06,
+      "total_power_w": 0.0003078757,
+      "percentage": "59.2%"
+    },
+    "Combinational": {
+      "internal_power_w": 0.0001191159,
+      "switching_power_w": 8.945432e-05,
+      "leakage_power_w": 3.186425e-06,
+      "total_power_w": 0.0002117567,
+      "percentage": "40.8%"
+    },
+    "Clock": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    },
+    "Macro": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    },
+    "Pad": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    }
+  }
+}

@@ -7,11 +7,11 @@
 //   0x03 POWER_H    RO  power_uw[8]
 //   0x04..0x06      --  reserved (state counters removed); reads return 0x00
 //   0x07 FLT_CAUSE  RO  [2:0] cause of last fault
-//   0x08 FLT_COUNT  RO  number of faults, saturates at 255
+//   0x08 FLT_COUNT  RO  number of faults, saturates at 15
 //   0x09 EN_SNAP    W   any write copies the energy total into the snapshot
 //   0x0A EN_B0      RO  snapshot [7:0]
 //   0x0B EN_B1      RO  snapshot [15:8]
-//   0x0C EN_B2      RO  snapshot [23:16]
+//   0x0C            --  reserved (energy is 16-bit); reads return 0x00
 //   0x0D EN_CLR     W   any write clears the energy total
 //
 // State encoding: 0=OFF 1=STARTUP 2=RUN 3=THROTTLED 4=SHUTDOWN 5=FAULT
@@ -24,7 +24,7 @@ module pmc_regs (
     output reg  [7:0] rd_data,
     input  wire       wr_en,
     input  wire [6:0] wr_addr,
-    input  wire [7:0] wr_data,
+    input  wire [4:0] wr_data,
 
     input  wire [2:0] state,
     input  wire [1:0] vid,
@@ -41,11 +41,11 @@ module pmc_regs (
 );
 
     reg [3:0]  ctrl;
-    reg [23:0] snap;
+    reg [15:0] snap;
 
-    wire [23:0] energy;
+    wire [15:0] energy;
     wire [2:0]  last_cause;
-    wire [7:0]  flt_count;
+    wire [3:0]  flt_count;
 
     wire en_clr   = wr_en && (wr_addr == 7'h0D);
 
@@ -66,7 +66,7 @@ module pmc_regs (
     always @(posedge clk) begin
         if (!rst_n) begin
             ctrl      <= 4'd0;
-            snap      <= 24'd0;
+            snap      <= 16'd0;
             fault_clr <= 1'b0;
         end else begin
             fault_clr <= 1'b0;
@@ -90,10 +90,9 @@ module pmc_regs (
             7'h02:   rd_data = power_uw[7:0];
             7'h03:   rd_data = {7'b0, power_uw[8]};
             7'h07:   rd_data = {5'b0, last_cause};
-            7'h08:   rd_data = flt_count;
+            7'h08:   rd_data = {4'b0, flt_count};
             7'h0A:   rd_data = snap[7:0];
             7'h0B:   rd_data = snap[15:8];
-            7'h0C:   rd_data = snap[23:16];
             default: rd_data = 8'h00;
         endcase
     end

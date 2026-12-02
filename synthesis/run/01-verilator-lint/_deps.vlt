@@ -1,0 +1,5 @@
+`verilator_config
+lint_off -rule DECLFILENAME
+lint_off -rule EOFNEWLINE
+lint_off -rule UNDRIVEN -file "/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/18c40b41caf84b43a45a9839c937cbc4.bb.v"
+lint_off -rule UNUSEDSIGNAL -file "/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/18c40b41caf84b43a45a9839c937cbc4.bb.v"

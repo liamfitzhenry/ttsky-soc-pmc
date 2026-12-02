@@ -1,0 +1,84 @@
+Reading timing models for corner nom_tt_025C_1v80…
+Reading timing library for the 'nom_tt_025C_1v80' corner at '/home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib'…
+Reading OpenROAD database at '/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/37-openroad-resizertimingpostcts/tt_um_soc_pmc.odb'…
+Reading design constraints file at '/nix/store/33pw6r3szpqrlxwi0ri36rfq68whzq26-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/base.sdc'…
+[INFO] Using clock clk…
+[INFO] Setting output delay to: 4.0
+[INFO] Setting input delay to: 4.0
+[INFO] Setting load to: 0.033442
+[INFO] Setting clock uncertainty to: 0.25
+[INFO] Setting clock transition to: 0.1499999999999999944488848768742172978818416595458984375
+[INFO] Setting timing derate to: 5.0%
+[INFO] Setting signal min routing layer to: met1 and clock min routing layer to met1. 
+[INFO] Setting signal max routing layer to: met5 and clock max routing layer to met5. 
++ global_route -congestion_iterations 50 -verbose -allow_congestion
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 30%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 2534
+[INFO GRT-0019] Found 50 clock nets.
+[INFO GRT-0001] Minimum degree: 2
+[INFO GRT-0002] Maximum degree: 17
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal       4686          3119          33.44%
+met2       Vertical         4755          3150          33.75%
+met3       Horizontal       3440          2336          32.09%
+met4       Vertical         2370          1455          38.61%
+met5       Horizontal        726           374          48.48%
+---------------------------------------------------------------
+
+[INFO GRT-0101] Running extra iterations to remove overflow.
+[INFO GRT-0102] Start extra iteration 1/50
+[INFO GRT-0102] Start extra iteration 2/50
+[INFO GRT-0102] Start extra iteration 3/50
+[INFO GRT-0102] Start extra iteration 4/50
+[INFO GRT-0197] Via related to pin nodes: 6709
+[INFO GRT-0198] Via related Steiner nodes: 147
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 8539
+[INFO GRT-0112] Final usage 3D: 29932
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Overflow
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1              3119          1993           63.90%             0 /  0 /  0
+met2              3150          1804           57.27%             0 /  0 /  0
+met3              2336           368           15.75%             0 /  0 /  0
+met4              1455           145            9.97%             0 /  0 /  0
+met5               374             5            1.34%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total            10434          4315           41.36%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 49169 um
+[INFO GRT-0014] Routed nets: 1205
+[INFO GRT-0303] Global routing runtime = 00:00:00
+Setting global connections for newly added cells…
+[INFO] Setting global connections...
+[INFO ODB-0403] 0 connections made, 0 conflicts skipped.
+Updating metrics…
+Cell type report:                       Count       Area
+  Fill cell                                78     292.78
+  Tap cell                                225     281.52
+  Buffer                                    9      45.04
+  Clock buffer                             60    1128.58
+  Timing Repair Buffer                    297    2715.10
+  Inverter                                 19      71.32
+  Sequential cell                         171    3639.74
+  Multi-Input combinational cell          644    5717.98
+  Total                                  1503   13892.07
+Writing OpenROAD database to '/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/39-openroad-globalrouting/tt_um_soc_pmc.odb'…
+Writing layout to '/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/39-openroad-globalrouting/tt_um_soc_pmc.def'…

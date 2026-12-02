@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "corners": {
+    "max_ss_100C_1v60": {
+      "wns": 4.2645,
+      "tns": 0.0,
+      "worstHoldSlack": 0.8683,
+      "holdTns": 0.0,
+      "violatingEndpoints": {
+        "setup": 0,
+        "hold": 0
+      },
+      "designRuleViolations": {
+        "maxSlew": 1
+      },
+      "clockSkew": null,
+      "unconstrainedEndpoints": 0
+    },
+    "min_ff_n40C_1v95": {
+      "wns": 13.8221,
+      "tns": 0.0,
+      "worstHoldSlack": 0.1058,
+      "holdTns": 0.0,
+      "violatingEndpoints": {
+        "setup": 0,
+        "hold": 0
+      },
+      "designRuleViolations": {
+        "maxSlew": 1
+      },
+      "clockSkew": null,
+      "unconstrainedEndpoints": 0
+    },
+    "nom_tt_025C_1v80": {
+      "wns": 12.2898,
+      "tns": 0.0,
+      "worstHoldSlack": 0.3229,
+      "holdTns": 0.0,
+      "violatingEndpoints": {
+        "setup": 0,
+        "hold": 0
+      },
+      "designRuleViolations": {
+        "maxSlew": 1
+      },
+      "clockSkew": null,
+      "unconstrainedEndpoints": 0
+    }
+  }
+}

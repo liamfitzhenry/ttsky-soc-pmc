@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "jobType": "openlane",
+  "generatedAt": "2026-12-02T00:02:44Z",
+  "artifacts": [
+    "design/hierarchy.json",
+    "design/logic_netlist.json",
+    "design/netlist.json",
+    "timing/summary.json",
+    "timing/critical_paths.json",
+    "timing/logic_critical_paths.json",
+    "power/hierarchy.json",
+    "lint/lint.json",
+    "signoff/lvs.json",
+    "stages.json"
+  ]
+}

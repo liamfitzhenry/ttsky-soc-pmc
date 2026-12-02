@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "tool": "verilator",
+      "severity": "warning",
+      "code": "UNUSEDSIGNAL",
+      "file": "src/spi_slave.v",
+      "line": 56,
+      "col": 16,
+      "message": "Bits of signal are not used: 'wr_now'[7:5]"
+    }
+  ]
+}

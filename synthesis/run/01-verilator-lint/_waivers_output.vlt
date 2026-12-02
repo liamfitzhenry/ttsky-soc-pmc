@@ -1,0 +1,11 @@
+// DESCRIPTION: Verilator output: Waivers generated with --waiver-output
+
+`verilator_config
+
+// Below are suggested waivers. You have three options:
+//   1. Fix the reason for the linter warning in the Verilog sources
+//   2. Keep the waiver permanently if you are sure it is okay
+//   3. Keep the waiver temporarily to suppress the output
+
+// lint_off -rule UNUSEDSIGNAL -file "*/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v" -match "Bits of signal are not used: 'wr_now'[7:5]*"
+

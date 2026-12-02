@@ -17,7 +17,7 @@ module spi_slave (
     input  wire [7:0] rd_data,   // value of that register
     output reg        wr_en,     // one-clock write strobe
     output reg  [6:0] wr_addr,
-    output reg  [7:0] wr_data
+    output reg  [4:0] wr_data
 );
 
     reg [1:0] cs_s;
@@ -45,8 +45,8 @@ module spi_slave (
     wire sck_fall = ~sck_s[1] & sck_d;
 
     reg [3:0] bitcnt;
-    reg [7:0] hdr;
-    reg [7:0] dat;
+    reg [6:0] hdr;
+    reg [6:0] dat;
     reg [7:0] tx;
     reg       miso_r;
     reg       rw;
@@ -62,15 +62,15 @@ module spi_slave (
     always @(posedge clk) begin
         if (!rst_n) begin
             bitcnt  <= 4'd0;
-            hdr     <= 8'd0;
-            dat     <= 8'd0;
+            hdr     <= 7'd0;
+            dat     <= 7'd0;
             tx      <= 8'd0;
             miso_r  <= 1'b0;
             rw      <= 1'b0;
             addr    <= 7'd0;
             wr_en   <= 1'b0;
             wr_addr <= 7'd0;
-            wr_data <= 8'd0;
+            wr_data <= 5'd0;
         end else begin
             wr_en <= 1'b0;
 
@@ -81,9 +81,9 @@ module spi_slave (
                 bitcnt <= bitcnt + 4'd1;
 
                 if (bitcnt < 4'd8)
-                    hdr <= {hdr[6:0], mosi};
+                    hdr <= {hdr[5:0], mosi};
                 else
-                    dat <= {dat[6:0], mosi};
+                    dat <= {dat[5:0], mosi};
 
                 // last header bit: latch rw and address, load read value
                 if (bitcnt == 4'd7) begin
@@ -96,7 +96,7 @@ module spi_slave (
                 if (bitcnt == 4'd15 && rw) begin
                     wr_en   <= 1'b1;
                     wr_addr <= addr;
-                    wr_data <= wr_now;
+                    wr_data <= wr_now[4:0];
                 end
 
             end else if (sck_fall) begin

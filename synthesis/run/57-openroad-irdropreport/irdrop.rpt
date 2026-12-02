@@ -1,0 +1,26 @@
++ analyze_power_grid -net VPWR -voltage_file /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/57-openroad-irdropreport/net-VPWR.csv
+[INFO PSM-0040] All shapes on net VPWR are connected.
+########## IR report #################
+Net              : VPWR
+Corner           : nom_tt_025C_1v80
+Total power      : 1.37e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 2.85e-05 V
+Worstcase IR drop: 8.55e-05 V
+Percentage drop  : 0.00 %
+######################################
++ analyze_power_grid -net VGND -voltage_file /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/57-openroad-irdropreport/net-VGND.csv
+[INFO PSM-0040] All shapes on net VGND are connected.
+########## IR report #################
+Net              : VGND
+Corner           : nom_tt_025C_1v80
+Total power      : 1.37e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 7.48e-05 V
+Average voltage  : 2.80e-05 V
+Average IR drop  : 2.80e-05 V
+Worstcase IR drop: 7.48e-05 V
+Percentage drop  : 0.00 %
+######################################

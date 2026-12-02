@@ -44,7 +44,7 @@ module tt_um_soc_pmc (
     wire [7:0] rd_data;
     wire       wr_en;
     wire [6:0] wr_addr;
-    wire [7:0] wr_data;
+    wire [4:0] wr_data;
     wire       ovr_en, ovr_pwr_req;
     wire [1:0] ovr_perf_req;
     wire       spi_clr;
@@ -72,11 +72,29 @@ module tt_um_soc_pmc (
     wire [2:0] fault_cause;
     wire       tick;
 
-    reg [TICK_BITS-1:0] tick_cnt;
-    assign tick = &tick_cnt;
+    // Tick generator: one pulse every 2^TICK_BITS clocks.
+    // Split into two TICK_BITS/2 stages so no counter bit fans out across the
+    // full width. A single 16-bit incrementer made bit 0 drive the carry of
+    // bits 1..15 (~15 loads) -- the slow-transition (slew) net. Cascading two
+    // 8-bit halves bounds the worst fanout to ~8 with identical tick timing.
+    localparam HALF_BITS = TICK_BITS/2;
+
+    reg [HALF_BITS-1:0] tick_lo;
+    reg [HALF_BITS-1:0] tick_hi;
+
+    wire lo_carry = &tick_lo;                 // low half at max: carry up
+
+    assign tick = lo_carry & (&tick_hi);      // == &{tick_hi, tick_lo}
+
     always @(posedge clk) begin
-        if (!rst_n) tick_cnt <= {TICK_BITS{1'b0}};
-        else        tick_cnt <= tick_cnt + 1'b1;
+        if (!rst_n) begin
+            tick_lo <= {HALF_BITS{1'b0}};
+            tick_hi <= {HALF_BITS{1'b0}};
+        end else begin
+            tick_lo <= tick_lo + 1'b1;
+            if (lo_carry)
+                tick_hi <= tick_hi + 1'b1;
+        end
     end
 
     pmc_regs u_regs (

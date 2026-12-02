@@ -2,7 +2,7 @@
 module energy_acc_tb;
     reg        clk = 0, rst_n = 0, tick = 0, clr = 0;
     reg  [8:0] p = 0;
-    wire [23:0] e;
+    wire [15:0] e;
     integer errors = 0;
     always #5 clk = ~clk;
 
@@ -15,7 +15,7 @@ module energy_acc_tb;
         end
     endtask
 
-    task chk(input [23:0] exp, input [8*40-1:0] msg);
+    task chk(input [15:0] exp, input [8*40-1:0] msg);
         begin
             if (e !== exp) begin
                 $display("FAIL: %0s got %0d expected %0d", msg, e, exp);
@@ -40,7 +40,7 @@ module energy_acc_tb;
         chk(0, "clear resets total");
 
         p = 511; repeat (40000) pulse_tick;
-        chk(24'hFFFFFF, "saturates at 2^24-1");
+        chk(16'hFFFF, "saturates at 2^16-1");
 
         if (errors == 0) $display("ALL TESTS PASSED");
         else             $display("%0d TEST(S) FAILED", errors);

@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "corners": {
+    "max_ss_100C_1v60": {
+      "total": {
+        "internalW": 0.0007698247,
+        "switchingW": 0.0003318619,
+        "leakageW": 8.308786e-06,
+        "totalW": 0.001109995
+      },
+      "instances": []
+    },
+    "min_ff_n40C_1v95": {
+      "total": {
+        "internalW": 0.001099177,
+        "switchingW": 0.0004701556,
+        "leakageW": 2.060467e-08,
+        "totalW": 0.001569353
+      },
+      "instances": []
+    },
+    "nom_tt_025C_1v80": {
+      "total": {
+        "internalW": 0.0009602881,
+        "switchingW": 0.0004109472,
+        "leakageW": 7.990386e-09,
+        "totalW": 0.001371243
+      },
+      "instances": []
+    }
+  }
+}

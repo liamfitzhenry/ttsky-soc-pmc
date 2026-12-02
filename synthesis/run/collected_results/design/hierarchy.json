@@ -1,0 +1,1074 @@
+{
+  "schemaVersion": 1,
+  "top": "tt_um_soc_pmc",
+  "modules": [
+    {
+      "name": "$paramod\\sync\\RESET_VAL=1'0",
+      "file": "src/sync.v",
+      "line": 4,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "d_async",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "d_sync",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "$paramod\\sync\\RESET_VAL=1'1",
+      "file": "src/sync.v",
+      "line": 4,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "d_async",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "d_sync",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "$paramod\\timer\\BITS=s32'00000000000000000000000000000110",
+      "file": "src/timer.v",
+      "line": 4,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "load",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "value",
+          "dir": "input",
+          "width": 6,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "expired",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "$paramod\\timer\\BITS=s32'00000000000000000000000000000111",
+      "file": "src/timer.v",
+      "line": 4,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "load",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "value",
+          "dir": "input",
+          "width": 7,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "expired",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "clk_div",
+      "file": "src/clk_div.v",
+      "line": 1,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "div_req",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clk_out",
+          "dir": "output",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "div_cur",
+          "dir": "output",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk",
+        "clk_out"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "dvfs_ctrl",
+      "file": "src/dvfs_ctrl.v",
+      "line": 1,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "dvfs_req",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "throttled",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fsm_fault",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "vreg_ack",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clk_hi_ack",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "v_code",
+          "dir": "output",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clk_div_code",
+          "dir": "output",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "dvfs_busy",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "dvfs_fault",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "energy_acc",
+      "file": "src/energy_acc.v",
+      "line": 7,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "tick",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "power_uw",
+          "dir": "input",
+          "width": 9,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clr",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "energy",
+          "dir": "output",
+          "width": 16,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "fault_log",
+      "file": "src/fault_log.v",
+      "line": 8,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "fault_pulse",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "cause",
+          "dir": "input",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "last_cause",
+          "dir": "output",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "count",
+          "dir": "output",
+          "width": 4,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "pmc_regs",
+      "file": "src/pmc_regs.v",
+      "line": 19,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "rd_addr",
+          "dir": "input",
+          "width": 7,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "rd_data",
+          "dir": "output",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_en",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_addr",
+          "dir": "input",
+          "width": 7,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_data",
+          "dir": "input",
+          "width": 5,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "state",
+          "dir": "input",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "vid",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "power_uw",
+          "dir": "input",
+          "width": 9,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "tick",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_pulse",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_cause",
+          "dir": "input",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "ovr_en",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "ovr_pwr_req",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "ovr_perf_req",
+          "dir": "output",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_clr",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [
+        {
+          "name": "u_energy",
+          "module": "energy_acc"
+        },
+        {
+          "name": "u_flt",
+          "module": "fault_log"
+        }
+      ],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "power_fsm",
+      "file": "src/power_fsm.v",
+      "line": 11,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "pwr_req",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "perf_req",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "pg_a",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "pg_b",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "pg_c",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "therm_warn",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "therm_crit",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "oc",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "dvfs_busy",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "dvfs_fault",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_clr",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "en_a",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "en_b",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "en_c",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "dvfs_enable",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "perf_target",
+          "dir": "output",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "in_fault",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "in_throttled",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_pulse",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "fault_cause",
+          "dir": "output",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "status_state",
+          "dir": "output",
+          "width": 3,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "power_monitor",
+      "file": "src/power_monitor.v",
+      "line": 11,
+      "ports": [
+        {
+          "name": "vid",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clk_sel",
+          "dir": "input",
+          "width": 2,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "ready",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "power_uw",
+          "dir": "output",
+          "width": 9,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [],
+      "inferredResets": []
+    },
+    {
+      "name": "spi_slave",
+      "file": "src/spi_slave.v",
+      "line": 6,
+      "ports": [
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        },
+        {
+          "name": "spi_cs_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "spi_sck",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "spi_mosi",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "spi_miso",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "spi_miso_oe",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "rd_addr",
+          "dir": "output",
+          "width": 7,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "rd_data",
+          "dir": "input",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_en",
+          "dir": "output",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_addr",
+          "dir": "output",
+          "width": 7,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "wr_data",
+          "dir": "output",
+          "width": 5,
+          "isClock": false,
+          "isReset": false
+        }
+      ],
+      "instances": [],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    },
+    {
+      "name": "tt_um_soc_pmc",
+      "file": "src/tt_um_soc_pmc.v",
+      "line": 5,
+      "ports": [
+        {
+          "name": "ui_in",
+          "dir": "input",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "uo_out",
+          "dir": "output",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "uio_in",
+          "dir": "input",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "uio_out",
+          "dir": "output",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "uio_oe",
+          "dir": "output",
+          "width": 8,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "ena",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": false
+        },
+        {
+          "name": "clk",
+          "dir": "input",
+          "width": 1,
+          "isClock": true,
+          "isReset": false
+        },
+        {
+          "name": "rst_n",
+          "dir": "input",
+          "width": 1,
+          "isClock": false,
+          "isReset": true
+        }
+      ],
+      "instances": [
+        {
+          "name": "u_div",
+          "module": "clk_div"
+        },
+        {
+          "name": "u_dvfs",
+          "module": "dvfs_ctrl"
+        },
+        {
+          "name": "u_fsm",
+          "module": "power_fsm"
+        },
+        {
+          "name": "u_pwr",
+          "module": "power_monitor"
+        },
+        {
+          "name": "u_regs",
+          "module": "pmc_regs"
+        },
+        {
+          "name": "u_spi",
+          "module": "spi_slave"
+        }
+      ],
+      "stats": {
+        "cells": 0,
+        "wires": 0,
+        "memBits": 0,
+        "areaUm2": null
+      },
+      "inferredClocks": [
+        "clk"
+      ],
+      "inferredResets": [
+        "rst_n"
+      ]
+    }
+  ]
+}

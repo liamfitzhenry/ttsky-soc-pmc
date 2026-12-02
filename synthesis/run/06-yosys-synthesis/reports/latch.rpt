@@ -1,0 +1,11 @@
+
+25. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\power_monitor.\power_uw' from process `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+No latch inferred for signal `\pmc_regs.\rd_data' from process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+No latch inferred for signal `\power_fsm.\tmr_load' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\tmr_val' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\next_state' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_load' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_val' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\next_state' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+No latch inferred for signal `\clk_div.\div_max' from process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.

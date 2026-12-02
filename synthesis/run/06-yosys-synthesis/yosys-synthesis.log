@@ -1,0 +1,2367 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Liberty frontend: /home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+[INFO] Using SDC file '/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/06-yosys-synthesis/synthesis.abc.sdc' for ABC…
+
+2. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v' to AST representation.
+Storing AST representation for module `$abstract\tt_um_soc_pmc'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v' to AST representation.
+Storing AST representation for module `$abstract\pmc_regs'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v' to AST representation.
+Storing AST representation for module `$abstract\power_fsm'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v' to AST representation.
+Storing AST representation for module `$abstract\dvfs_ctrl'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v' to AST representation.
+Storing AST representation for module `$abstract\clk_div'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v' to AST representation.
+Storing AST representation for module `$abstract\spi_slave'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v' to AST representation.
+Storing AST representation for module `$abstract\power_monitor'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v' to AST representation.
+Storing AST representation for module `$abstract\energy_acc'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v' to AST representation.
+Storing AST representation for module `$abstract\fault_log'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v' to AST representation.
+Storing AST representation for module `$abstract\timer'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v' to AST representation.
+Storing AST representation for module `$abstract\sync'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+14. Executing AST frontend in derive mode using pre-parsed AST for module `\tt_um_soc_pmc'.
+Generating RTLIL representation for module `\tt_um_soc_pmc'.
+
+14.1. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+
+14.2. Executing AST frontend in derive mode using pre-parsed AST for module `\power_monitor'.
+Generating RTLIL representation for module `\power_monitor'.
+
+14.3. Executing AST frontend in derive mode using pre-parsed AST for module `\clk_div'.
+Generating RTLIL representation for module `\clk_div'.
+
+14.4. Executing AST frontend in derive mode using pre-parsed AST for module `\dvfs_ctrl'.
+Generating RTLIL representation for module `\dvfs_ctrl'.
+
+14.5. Executing AST frontend in derive mode using pre-parsed AST for module `\power_fsm'.
+Generating RTLIL representation for module `\power_fsm'.
+
+14.6. Executing AST frontend in derive mode using pre-parsed AST for module `\pmc_regs'.
+Generating RTLIL representation for module `\pmc_regs'.
+
+14.7. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_slave'.
+Generating RTLIL representation for module `\spi_slave'.
+Parameter \RESET_VAL = 1'0
+
+14.8. Executing AST frontend in derive mode using pre-parsed AST for module `\sync'.
+Parameter \RESET_VAL = 1'0
+Generating RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'1
+
+14.9. Executing AST frontend in derive mode using pre-parsed AST for module `\sync'.
+Parameter \RESET_VAL = 1'1
+Generating RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'1
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'1
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+
+14.10. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:     \power_fsm
+Used module:     \pmc_regs
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+
+14.11. Executing AST frontend in derive mode using pre-parsed AST for module `\fault_log'.
+Generating RTLIL representation for module `\fault_log'.
+
+14.12. Executing AST frontend in derive mode using pre-parsed AST for module `\energy_acc'.
+Generating RTLIL representation for module `\energy_acc'.
+Parameter \BITS = 6
+
+14.13. Executing AST frontend in derive mode using pre-parsed AST for module `\timer'.
+Parameter \BITS = 6
+Generating RTLIL representation for module `$paramod\timer\BITS=s32'00000000000000000000000000000110'.
+Parameter \BITS = 7
+
+14.14. Executing AST frontend in derive mode using pre-parsed AST for module `\timer'.
+Parameter \BITS = 7
+Generating RTLIL representation for module `$paramod\timer\BITS=s32'00000000000000000000000000000111'.
+
+14.15. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+
+14.16. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+Removing unused module `$abstract\sync'.
+Removing unused module `$abstract\timer'.
+Removing unused module `$abstract\fault_log'.
+Removing unused module `$abstract\energy_acc'.
+Removing unused module `$abstract\power_monitor'.
+Removing unused module `$abstract\spi_slave'.
+Removing unused module `$abstract\clk_div'.
+Removing unused module `$abstract\dvfs_ctrl'.
+Removing unused module `$abstract\power_fsm'.
+Removing unused module `$abstract\pmc_regs'.
+Removing unused module `$abstract\tt_um_soc_pmc'.
+Removed 11 unused modules.
+Renaming module tt_um_soc_pmc to tt_um_soc_pmc.
+
+15. Executing ATTRMAP pass (move or copy attributes).
+
+16. Executing TRIBUF pass.
+
+17. Executing HIERARCHY pass (managing design hierarchy).
+
+17.1. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+
+17.2. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+Removed 0 unused modules.
+
+18. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+19. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15 in module tt_um_soc_pmc.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8 in module tt_um_soc_pmc.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19 in module power_monitor.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281 in module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276 in module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273 in module energy_acc.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268 in module fault_log.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266 in module $paramod\sync\RESET_VAL=1'1.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264 in module $paramod\sync\RESET_VAL=1'0.
+Marked 4 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256 in module spi_slave.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249 in module spi_slave.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248 in module pmc_regs.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246 in module pmc_regs.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166 in module power_fsm.
+Marked 36 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137 in module power_fsm.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135 in module power_fsm.
+Marked 4 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80 in module dvfs_ctrl.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75 in module dvfs_ctrl.
+Marked 20 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60 in module dvfs_ctrl.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51 in module dvfs_ctrl.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23 in module clk_div.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21 in module clk_div.
+Removed a total of 0 dead cases.
+
+20. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 14 redundant assignments.
+Promoted 9 assignments to connections.
+
+21. Executing PROC_INIT pass (extract init attributes).
+
+22. Executing PROC_ARST pass (detect async resets in processes).
+
+23. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~105 debug messages>
+
+24. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+     1/1: $0\spi_clr_latch[0:0]
+Creating decoders for process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+     1/2: $0\tick_lo[7:0]
+     2/2: $0\tick_hi[7:0]
+Creating decoders for process `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+     1/2: $2\power_uw[8:0]
+     2/2: $1\power_uw[8:0]
+Creating decoders for process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+     1/1: $0\cnt[6:0]
+Creating decoders for process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+     1/1: $0\cnt[5:0]
+Creating decoders for process `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+     1/1: $0\energy[15:0]
+Creating decoders for process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+     1/2: $0\count[3:0]
+     2/2: $0\last_cause[2:0]
+Creating decoders for process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+     1/2: $0\stable[0:0]
+     2/2: $0\meta[0:0]
+Creating decoders for process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+     1/2: $0\stable[0:0]
+     2/2: $0\meta[0:0]
+Creating decoders for process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+     1/10: $0\wr_en[0:0]
+     2/10: $0\addr[6:0]
+     3/10: $0\rw[0:0]
+     4/10: $0\miso_r[0:0]
+     5/10: $0\tx[7:0]
+     6/10: $0\dat[6:0]
+     7/10: $0\hdr[6:0]
+     8/10: $0\bitcnt[3:0]
+     9/10: $0\wr_data[4:0]
+    10/10: $0\wr_addr[6:0]
+Creating decoders for process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+     1/4: $0\sck_d[0:0]
+     2/4: $0\mosi_s[1:0]
+     3/4: $0\sck_s[1:0]
+     4/4: $0\cs_s[1:0]
+Creating decoders for process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+     1/1: $1\rd_data[7:0]
+Creating decoders for process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+     1/3: $0\fault_clr[0:0]
+     2/3: $0\snap[15:0]
+     3/3: $0\ctrl[3:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+     1/3: $2\tmr_val[5:0]
+     2/3: $1\tmr_load[0:0]
+     3/3: $1\tmr_val[5:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+     1/36: $36\next_state[3:0]
+     2/36: $35\next_state[3:0]
+     3/36: $34\next_state[3:0]
+     4/36: $33\next_state[3:0]
+     5/36: $32\next_state[3:0]
+     6/36: $31\next_state[3:0]
+     7/36: $30\next_state[3:0]
+     8/36: $29\next_state[3:0]
+     9/36: $28\next_state[3:0]
+    10/36: $27\next_state[3:0]
+    11/36: $26\next_state[3:0]
+    12/36: $25\next_state[3:0]
+    13/36: $24\next_state[3:0]
+    14/36: $23\next_state[3:0]
+    15/36: $22\next_state[3:0]
+    16/36: $21\next_state[3:0]
+    17/36: $20\next_state[3:0]
+    18/36: $19\next_state[3:0]
+    19/36: $18\next_state[3:0]
+    20/36: $17\next_state[3:0]
+    21/36: $16\next_state[3:0]
+    22/36: $15\next_state[3:0]
+    23/36: $14\next_state[3:0]
+    24/36: $13\next_state[3:0]
+    25/36: $12\next_state[3:0]
+    26/36: $11\next_state[3:0]
+    27/36: $10\next_state[3:0]
+    28/36: $9\next_state[3:0]
+    29/36: $8\next_state[3:0]
+    30/36: $7\next_state[3:0]
+    31/36: $6\next_state[3:0]
+    32/36: $5\next_state[3:0]
+    33/36: $4\next_state[3:0]
+    34/36: $3\next_state[3:0]
+    35/36: $2\next_state[3:0]
+    36/36: $1\next_state[3:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+     1/1: $0\state[3:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+     1/2: $0\clk_div_code[1:0]
+     2/2: $0\v_code[1:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+     1/1: $1\tmr_val[6:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+     1/20: $20\next_state[3:0]
+     2/20: $19\next_state[3:0]
+     3/20: $18\next_state[3:0]
+     4/20: $17\next_state[3:0]
+     5/20: $16\next_state[3:0]
+     6/20: $15\next_state[3:0]
+     7/20: $14\next_state[3:0]
+     8/20: $13\next_state[3:0]
+     9/20: $12\next_state[3:0]
+    10/20: $11\next_state[3:0]
+    11/20: $10\next_state[3:0]
+    12/20: $9\next_state[3:0]
+    13/20: $8\next_state[3:0]
+    14/20: $7\next_state[3:0]
+    15/20: $6\next_state[3:0]
+    16/20: $5\next_state[3:0]
+    17/20: $4\next_state[3:0]
+    18/20: $3\next_state[3:0]
+    19/20: $2\next_state[3:0]
+    20/20: $1\next_state[3:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+     1/4: $0\state[3:0]
+     2/4: $0\dn_tgt[1:0]
+     3/4: $0\up_tgt[1:0]
+     4/4: $0\fault_flag[0:0]
+Creating decoders for process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+     1/3: $0\cnt[2:0]
+     2/3: $0\clk_out[0:0]
+     3/3: $0\div_cur[1:0]
+Creating decoders for process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+     1/1: $1\div_max[2:0]
+
+25. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\power_monitor.\power_uw' from process `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+No latch inferred for signal `\pmc_regs.\rd_data' from process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+No latch inferred for signal `\power_fsm.\tmr_load' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\tmr_val' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\next_state' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_load' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_val' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\next_state' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+No latch inferred for signal `\clk_div.\div_max' from process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+
+26. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tt_um_soc_pmc.\spi_clr_latch' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+  created $dff cell `$procdff$1387' with positive edge clock.
+Creating register for signal `\tt_um_soc_pmc.\tick_lo' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+  created $dff cell `$procdff$1388' with positive edge clock.
+Creating register for signal `\tt_um_soc_pmc.\tick_hi' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+  created $dff cell `$procdff$1389' with positive edge clock.
+Creating register for signal `$paramod\timer\BITS=s32'00000000000000000000000000000111.\cnt' using process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+  created $dff cell `$procdff$1390' with positive edge clock.
+Creating register for signal `$paramod\timer\BITS=s32'00000000000000000000000000000110.\cnt' using process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+  created $dff cell `$procdff$1391' with positive edge clock.
+Creating register for signal `\energy_acc.\energy' using process `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+  created $dff cell `$procdff$1392' with positive edge clock.
+Creating register for signal `\fault_log.\last_cause' using process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+  created $dff cell `$procdff$1393' with positive edge clock.
+Creating register for signal `\fault_log.\count' using process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+  created $dff cell `$procdff$1394' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'1.\meta' using process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+  created $dff cell `$procdff$1395' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'1.\stable' using process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+  created $dff cell `$procdff$1396' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'0.\meta' using process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+  created $dff cell `$procdff$1397' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'0.\stable' using process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+  created $dff cell `$procdff$1398' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_en' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1399' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_addr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1400' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_data' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1401' with positive edge clock.
+Creating register for signal `\spi_slave.\bitcnt' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1402' with positive edge clock.
+Creating register for signal `\spi_slave.\hdr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1403' with positive edge clock.
+Creating register for signal `\spi_slave.\dat' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1404' with positive edge clock.
+Creating register for signal `\spi_slave.\tx' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1405' with positive edge clock.
+Creating register for signal `\spi_slave.\miso_r' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1406' with positive edge clock.
+Creating register for signal `\spi_slave.\rw' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1407' with positive edge clock.
+Creating register for signal `\spi_slave.\addr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1408' with positive edge clock.
+Creating register for signal `\spi_slave.\cs_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1409' with positive edge clock.
+Creating register for signal `\spi_slave.\sck_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1410' with positive edge clock.
+Creating register for signal `\spi_slave.\mosi_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1411' with positive edge clock.
+Creating register for signal `\spi_slave.\sck_d' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1412' with positive edge clock.
+Creating register for signal `\pmc_regs.\fault_clr' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1413' with positive edge clock.
+Creating register for signal `\pmc_regs.\ctrl' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1414' with positive edge clock.
+Creating register for signal `\pmc_regs.\snap' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1415' with positive edge clock.
+Creating register for signal `\power_fsm.\state' using process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+  created $dff cell `$procdff$1416' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\v_code' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+  created $dff cell `$procdff$1417' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\clk_div_code' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+  created $dff cell `$procdff$1418' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\state' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1419' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\fault_flag' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1420' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\up_tgt' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1421' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\dn_tgt' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1422' with positive edge clock.
+Creating register for signal `\clk_div.\div_cur' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1423' with positive edge clock.
+Creating register for signal `\clk_div.\clk_out' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1424' with positive edge clock.
+Creating register for signal `\clk_div.\cnt' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1425' with positive edge clock.
+
+27. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+28. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+Removing empty process `tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+Found and cleaned up 2 empty switches in `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+Removing empty process `tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+Found and cleaned up 2 empty switches in `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+Removing empty process `power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+Found and cleaned up 3 empty switches in `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+Removing empty process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+Found and cleaned up 3 empty switches in `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+Removing empty process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+Found and cleaned up 3 empty switches in `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+Removing empty process `energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+Found and cleaned up 3 empty switches in `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+Removing empty process `fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+Found and cleaned up 1 empty switch in `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+Removing empty process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+Found and cleaned up 1 empty switch in `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+Removing empty process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+Found and cleaned up 8 empty switches in `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+Removing empty process `spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+Found and cleaned up 1 empty switch in `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+Removing empty process `spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+Found and cleaned up 1 empty switch in `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+Removing empty process `pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+Found and cleaned up 3 empty switches in `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+Removing empty process `pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+Found and cleaned up 2 empty switches in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+Found and cleaned up 36 empty switches in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+Found and cleaned up 1 empty switch in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+Found and cleaned up 4 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+Found and cleaned up 1 empty switch in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+Found and cleaned up 20 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+Found and cleaned up 5 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+Found and cleaned up 2 empty switches in `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+Removing empty process `clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+Found and cleaned up 1 empty switch in `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+Removing empty process `clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+Cleaned up 106 empty switches.
+
+29. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_soc_pmc...
+Checking module power_monitor...
+Checking module $paramod\timer\BITS=s32'00000000000000000000000000000111...
+Checking module $paramod\timer\BITS=s32'00000000000000000000000000000110...
+Checking module energy_acc...
+Checking module fault_log...
+Checking module $paramod\sync\RESET_VAL=1'1...
+Checking module $paramod\sync\RESET_VAL=1'0...
+Checking module spi_slave...
+Checking module pmc_regs...
+Checking module power_fsm...
+Checking module dvfs_ctrl...
+Checking module clk_div...
+Found and reported 0 problems.
+
+30. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~5 debug messages>
+Optimizing module power_monitor.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+<suppressed ~3 debug messages>
+Optimizing module energy_acc.
+Optimizing module fault_log.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\sync\RESET_VAL=1'1.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\sync\RESET_VAL=1'0.
+<suppressed ~2 debug messages>
+Optimizing module spi_slave.
+<suppressed ~14 debug messages>
+Optimizing module pmc_regs.
+<suppressed ~6 debug messages>
+Optimizing module power_fsm.
+<suppressed ~27 debug messages>
+Optimizing module dvfs_ctrl.
+<suppressed ~13 debug messages>
+Optimizing module clk_div.
+<suppressed ~3 debug messages>
+
+31. Executing FLATTEN pass (flatten design).
+Deleting now unused module power_monitor.
+Deleting now unused module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+Deleting now unused module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+Deleting now unused module energy_acc.
+Deleting now unused module fault_log.
+Deleting now unused module $paramod\sync\RESET_VAL=1'1.
+Deleting now unused module $paramod\sync\RESET_VAL=1'0.
+Deleting now unused module spi_slave.
+Deleting now unused module pmc_regs.
+Deleting now unused module power_fsm.
+Deleting now unused module dvfs_ctrl.
+Deleting now unused module clk_div.
+<suppressed ~21 debug messages>
+
+32. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~3 debug messages>
+
+33. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 36 unused cells and 443 unused wires.
+<suppressed ~37 debug messages>
+
+34. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+35. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 705 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 575 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 574 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~393 debug messages>
+Removed a total of 131 cells.
+
+36. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1200.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1209.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1220.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1222.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1232.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1244.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1246.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1257.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1270.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1273.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1275.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1288.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1290.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1302.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1316.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1318.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1331.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1198.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$1003.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$1006.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$1008.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$1025.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$1027.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$1043.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$1060.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$536.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$544.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$547.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$549.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1114.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$557.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$559.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$566.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$575.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$578.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$580.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1122.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$589.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$591.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1124.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$599.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$609.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$612.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$614.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$624.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$626.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1133.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$635.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1135.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$646.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$649.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$651.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1137.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$662.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$664.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$674.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$686.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$689.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$691.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1145.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$703.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$705.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1147.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$716.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$729.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$732.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$734.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$747.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$749.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1154.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$761.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$775.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$778.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$780.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$794.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$796.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1163.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$809.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1165.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$824.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$827.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$830.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$832.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$847.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$850.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$852.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$867.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$869.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1173.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$883.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$899.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$902.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$905.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$907.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$923.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$926.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$928.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1183.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$944.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$946.
+    dead port 1/2 on $mux $flatten\u_dvfs.$procmux$1186.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$961.
+    dead port 2/2 on $mux $flatten\u_dvfs.$procmux$1188.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$978.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$981.
+    dead port 1/2 on $mux $flatten\u_fsm.$procmux$984.
+    dead port 2/2 on $mux $flatten\u_fsm.$procmux$986.
+    dead port 2/2 on $mux $flatten\u_pwr.$procmux$308.
+Removed 108 multiplexer ports.
+<suppressed ~375 debug messages>
+
+37. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+    New ctrl vector for $pmux cell $flatten\u_dvfs.$procmux$1080: { $flatten\u_dvfs.$procmux$1088_CMP $flatten\u_dvfs.$procmux$1087_CMP $flatten\u_dvfs.$procmux$1086_CMP $flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:88$57_Y $auto$opt_reduce.cc:137:opt_pmux$1448 }
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 1 changes.
+
+38. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 467 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 460 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 459 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 458 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~27 debug messages>
+Removed a total of 9 cells.
+
+39. Executing OPT_DFF pass (perform DFF optimizations).
+
+40. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 248 unused wires.
+<suppressed ~1 debug messages>
+
+41. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+42. Rerunning OPT passes. (Maybe there is more to do…)
+
+43. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~269 debug messages>
+
+44. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+    New ctrl vector for $pmux cell $flatten\u_fsm.$procmux$1063: { $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:271$236_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$170_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$171_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$173_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$177_Y $auto$opt_reduce.cc:137:opt_pmux$1450 $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$181_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$183_Y $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:237$185_Y $flatten\u_fsm.$procmux$1065_CMP \in_fault }
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 1 changes.
+
+45. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 459 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+46. Executing OPT_DFF pass (perform DFF optimizations).
+
+47. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+48. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+49. Rerunning OPT passes. (Maybe there is more to do…)
+
+50. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~266 debug messages>
+
+51. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+52. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 459 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+53. Executing OPT_DFF pass (perform DFF optimizations).
+
+54. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+55. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+56. Executing FSM pass (extract and optimize FSM).
+
+56.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking tt_um_soc_pmc.u_dvfs.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking tt_um_soc_pmc.u_fsm.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+Not marking tt_um_soc_pmc.u_regs.u_flt.last_cause as FSM state register:
+    Users of register don't seem to benefit from recoding.
+
+56.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+56.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+56.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+56.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+56.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+56.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+56.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+57. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+58. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 459 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+59. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~266 debug messages>
+
+60. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+61. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 459 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+62. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$1389 ($dff) from module tt_um_soc_pmc (D = $procmux$301_Y, Q = \tick_hi, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$1451 ($sdff) from module tt_um_soc_pmc (D = $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:96$11_Y, Q = \tick_hi).
+Adding SRST signal on $procdff$1388 ($dff) from module tt_um_soc_pmc (D = $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:94$10_Y, Q = \tick_lo, rval = 8'00000000).
+Adding SRST signal on $procdff$1387 ($dff) from module tt_um_soc_pmc (D = $procmux$293_Y, Q = \spi_clr_latch, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1454 ($sdff) from module tt_um_soc_pmc (D = $procmux$293_Y, Q = \spi_clr_latch).
+Adding SRST signal on $flatten\u_sync_vreg_ack.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_vreg_ack.meta, Q = \u_sync_vreg_ack.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_vreg_ack.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \ui_in [6], Q = \u_sync_vreg_ack.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_therm_warn.$procdff$1396 ($dff) from module tt_um_soc_pmc (D = \u_sync_therm_warn.meta, Q = \u_sync_therm_warn.stable, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_therm_warn.$procdff$1395 ($dff) from module tt_um_soc_pmc (D = \ui_in [3], Q = \u_sync_therm_warn.meta, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_therm_crit.$procdff$1396 ($dff) from module tt_um_soc_pmc (D = \u_sync_therm_crit.meta, Q = \u_sync_therm_crit.stable, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_therm_crit.$procdff$1395 ($dff) from module tt_um_soc_pmc (D = \ui_in [4], Q = \u_sync_therm_crit.meta, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_pwr_req.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_pwr_req.meta, Q = \u_sync_pwr_req.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pwr_req.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \uio_in [4], Q = \u_sync_pwr_req.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_c.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_pg_c.meta, Q = \u_sync_pg_c.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_c.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \ui_in [2], Q = \u_sync_pg_c.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_b.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_pg_b.meta, Q = \u_sync_pg_b.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_b.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \ui_in [1], Q = \u_sync_pg_b.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_a.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_pg_a.meta, Q = \u_sync_pg_a.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_pg_a.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \ui_in [0], Q = \u_sync_pg_a.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_perf_req1.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_perf_req1.meta, Q = \u_sync_perf_req1.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_perf_req1.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \uio_in [6], Q = \u_sync_perf_req1.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_perf_req0.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_perf_req0.meta, Q = \u_sync_perf_req0.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_perf_req0.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \uio_in [5], Q = \u_sync_perf_req0.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_oc.$procdff$1396 ($dff) from module tt_um_soc_pmc (D = \u_sync_oc.meta, Q = \u_sync_oc.stable, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_oc.$procdff$1395 ($dff) from module tt_um_soc_pmc (D = \ui_in [5], Q = \u_sync_oc.meta, rval = 1'1).
+Adding SRST signal on $flatten\u_sync_fault_clr.$procdff$1398 ($dff) from module tt_um_soc_pmc (D = \u_sync_fault_clr.meta, Q = \u_sync_fault_clr.stable, rval = 1'0).
+Adding SRST signal on $flatten\u_sync_fault_clr.$procdff$1397 ($dff) from module tt_um_soc_pmc (D = \ui_in [7], Q = \u_sync_fault_clr.meta, rval = 1'0).
+Adding SRST signal on $flatten\u_spi.$procdff$1412 ($dff) from module tt_um_soc_pmc (D = \u_spi.sck_s [1], Q = \u_spi.sck_d, rval = 1'0).
+Adding SRST signal on $flatten\u_spi.$procdff$1411 ($dff) from module tt_um_soc_pmc (D = { \u_spi.mosi_s [0] \uio_in [2] }, Q = \u_spi.mosi_s, rval = 2'00).
+Adding SRST signal on $flatten\u_spi.$procdff$1410 ($dff) from module tt_um_soc_pmc (D = { \u_spi.sck_s [0] \uio_in [1] }, Q = \u_spi.sck_s, rval = 2'00).
+Adding SRST signal on $flatten\u_spi.$procdff$1409 ($dff) from module tt_um_soc_pmc (D = { \u_spi.cs_s [0] \uio_in [0] }, Q = \u_spi.cs_s, rval = 2'11).
+Adding SRST signal on $flatten\u_spi.$procdff$1408 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$378_Y, Q = \u_spi.addr, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$1484 ($sdff) from module tt_um_soc_pmc (D = { \u_spi.hdr [5:0] \u_spi.mosi_s [1] }, Q = \u_spi.addr).
+Adding SRST signal on $flatten\u_spi.$procdff$1407 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$389_Y, Q = \u_spi.rw, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1490 ($sdff) from module tt_um_soc_pmc (D = \u_spi.hdr [6], Q = \u_spi.rw).
+Adding SRST signal on $flatten\u_spi.$procdff$1406 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$399_Y, Q = \u_spi.miso_r, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1496 ($sdff) from module tt_um_soc_pmc (D = \u_spi.tx [7], Q = \u_spi.miso_r).
+Adding SRST signal on $flatten\u_spi.$procdff$1405 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$417_Y, Q = \u_spi.tx, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$1506 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$414_Y, Q = \u_spi.tx).
+Adding SRST signal on $flatten\u_spi.$procdff$1404 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$429_Y, Q = \u_spi.dat, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$1518 ($sdff) from module tt_um_soc_pmc (D = { \u_spi.dat [5:0] \u_spi.mosi_s [1] }, Q = \u_spi.dat).
+Adding SRST signal on $flatten\u_spi.$procdff$1403 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$441_Y, Q = \u_spi.hdr, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$1526 ($sdff) from module tt_um_soc_pmc (D = { \u_spi.hdr [5:0] \u_spi.mosi_s [1] }, Q = \u_spi.hdr).
+Adding SRST signal on $flatten\u_spi.$procdff$1402 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$447_Y, Q = \u_spi.bitcnt, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$1532 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_spi.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:81$258_Y, Q = \u_spi.bitcnt).
+Adding SRST signal on $flatten\u_spi.$procdff$1401 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$461_Y, Q = \u_spi.wr_data, rval = 5'00000).
+Adding EN signal on $auto$ff.cc:337:slice$1538 ($sdff) from module tt_um_soc_pmc (D = { \u_spi.dat [3:0] \u_spi.mosi_s [1] }, Q = \u_spi.wr_data).
+Adding SRST signal on $flatten\u_spi.$procdff$1400 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$472_Y, Q = \u_spi.wr_addr, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$1544 ($sdff) from module tt_um_soc_pmc (D = \u_spi.addr, Q = \u_spi.wr_addr).
+Adding SRST signal on $flatten\u_spi.$procdff$1399 ($dff) from module tt_um_soc_pmc (D = $flatten\u_spi.$procmux$362_Y, Q = \u_spi.wr_en, rval = 1'0).
+Adding SRST signal on $flatten\u_regs.\u_flt.$procdff$1394 ($dff) from module tt_um_soc_pmc (D = $flatten\u_regs.\u_flt.$procmux$339_Y, Q = \u_regs.u_flt.count, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$1557 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_regs.\u_flt.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:24$271_Y, Q = \u_regs.u_flt.count).
+Adding SRST signal on $flatten\u_regs.\u_flt.$procdff$1393 ($dff) from module tt_um_soc_pmc (D = $flatten\u_regs.\u_flt.$procmux$344_Y, Q = \u_regs.u_flt.last_cause, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$1561 ($sdff) from module tt_um_soc_pmc (D = \u_regs.u_flt.cause, Q = \u_regs.u_flt.last_cause).
+Adding SRST signal on $flatten\u_regs.\u_energy.$procdff$1392 ($dff) from module tt_um_soc_pmc (D = $flatten\u_regs.\u_energy.$procmux$332_Y, Q = \u_regs.u_energy.energy, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$1563 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_regs.\u_energy.$procmux$330_Y, Q = \u_regs.u_energy.energy).
+Adding SRST signal on $flatten\u_regs.$procdff$1415 ($dff) from module tt_um_soc_pmc (D = $flatten\u_regs.$procmux$509_Y, Q = \u_regs.snap, rval = 16'0000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$1565 ($sdff) from module tt_um_soc_pmc (D = \u_regs.u_energy.energy, Q = \u_regs.snap).
+Adding SRST signal on $flatten\u_regs.$procdff$1414 ($dff) from module tt_um_soc_pmc (D = $flatten\u_regs.$procmux$517_Y, Q = \u_regs.ctrl, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:337:slice$1569 ($sdff) from module tt_um_soc_pmc (D = \u_spi.wr_data [3:0], Q = \u_regs.ctrl).
+Adding SRST signal on $flatten\u_regs.$procdff$1413 ($dff) from module tt_um_soc_pmc (D = \u_spi.wr_data [4], Q = \u_regs.fault_clr, rval = 1'0).
+Adding SRST signal on $flatten\u_fsm.\u_timer.$procdff$1391 ($dff) from module tt_um_soc_pmc (D = $flatten\u_fsm.\u_timer.$procmux$324_Y, Q = \u_fsm.u_timer.cnt, rval = 6'000000).
+Adding EN signal on $auto$ff.cc:337:slice$1576 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_fsm.\u_timer.$procmux$324_Y, Q = \u_fsm.u_timer.cnt).
+Adding SRST signal on $flatten\u_fsm.$procdff$1416 ($dff) from module tt_um_soc_pmc (D = \u_fsm.next_state, Q = \u_fsm.state, rval = 4'0000).
+Adding SRST signal on $flatten\u_dvfs.\u_timer.$procdff$1390 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.\u_timer.$procmux$316_Y, Q = \u_dvfs.u_timer.cnt, rval = 7'0000000).
+Adding EN signal on $auto$ff.cc:337:slice$1581 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.\u_timer.$procmux$316_Y, Q = \u_dvfs.u_timer.cnt).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1422 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1346_Y, Q = \u_dvfs.dn_tgt, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1585 ($sdff) from module tt_um_soc_pmc (D = \u_dvfs.dn_now, Q = \u_dvfs.dn_tgt).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1421 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1351_Y, Q = \u_dvfs.up_tgt, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1587 ($sdff) from module tt_um_soc_pmc (D = \u_dvfs.req, Q = \u_dvfs.up_tgt).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1420 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1359_Y, Q = \u_dvfs.fault_flag, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1589 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1359_Y, Q = \u_dvfs.fault_flag).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1419 ($dff) from module tt_um_soc_pmc (D = \u_dvfs.next_state, Q = \u_dvfs.state, rval = 4'0000).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1418 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1080_Y, Q = \u_dvfs.clk_div_code, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1594 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1080_Y, Q = \u_dvfs.clk_div_code).
+Adding SRST signal on $flatten\u_dvfs.$procdff$1417 ($dff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1094_Y, Q = \u_dvfs.v_code, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1598 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_dvfs.$procmux$1094_Y, Q = \u_dvfs.v_code).
+Adding SRST signal on $flatten\u_div.$procdff$1425 ($dff) from module tt_um_soc_pmc (D = $flatten\u_div.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:34$26_Y, Q = \u_div.cnt, rval = 3'000).
+Adding SRST signal on $flatten\u_div.$procdff$1424 ($dff) from module tt_um_soc_pmc (D = $flatten\u_div.$procmux$1371_Y, Q = \u_div.clk_out, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1607 ($sdff) from module tt_um_soc_pmc (D = $flatten\u_div.$not$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:31$25_Y, Q = \u_div.clk_out).
+Adding SRST signal on $flatten\u_div.$procdff$1423 ($dff) from module tt_um_soc_pmc (D = $flatten\u_div.$procmux$1377_Y, Q = \u_div.div_cur, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1609 ($sdff) from module tt_um_soc_pmc (D = \u_dvfs.clk_div_code, Q = \u_div.div_cur).
+
+63. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 100 unused cells and 100 unused wires.
+<suppressed ~101 debug messages>
+
+64. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~9 debug messages>
+
+65. Rerunning OPT passes. (Maybe there is more to do…)
+
+66. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+67. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+68. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 398 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 387 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 384 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~42 debug messages>
+Removed a total of 14 cells.
+
+69. Executing OPT_DFF pass (perform DFF optimizations).
+
+70. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 2 unused cells and 16 unused wires.
+<suppressed ~3 debug messages>
+
+71. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+72. Rerunning OPT passes. (Maybe there is more to do…)
+
+73. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+74. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+75. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 382 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+76. Executing OPT_DFF pass (perform DFF optimizations).
+
+77. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+78. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+79. Executing WREDUCE pass (reducing word size of cells).
+Removed top 28 address bits (of 32) from memory init port tt_um_soc_pmc.$flatten\u_pwr.$auto$mem.cc:351:emit$289 ($flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287).
+Removed top 1 bits (of 7) from FF cell tt_um_soc_pmc.$auto$ff.cc:337:slice$1519 ($sdffe).
+Removed top 1 bits (of 2) from port B of cell tt_um_soc_pmc.$auto$opt_dff.cc:235:make_patterns_logic$1457 ($ne).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_spi.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:89$260 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_spi.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:81$258 ($add).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_regs.\u_flt.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:24$271 ($add).
+Removed top 3 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$508_CMP0 ($eq).
+Removed top 6 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$497_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$496_CMP0 ($eq).
+Removed top 5 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$495_CMP0 ($eq).
+Removed top 4 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$494_CMP0 ($eq).
+Removed top 3 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$493_CMP0 ($eq).
+Removed top 3 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$492_CMP0 ($eq).
+Removed top 3 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$procmux$491_CMP0 ($eq).
+Removed top 1 bits (of 17) from port A of cell tt_um_soc_pmc.$flatten\u_regs.\u_energy.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:16$272 ($add).
+Removed top 8 bits (of 17) from port B of cell tt_um_soc_pmc.$flatten\u_regs.\u_energy.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:16$272 ($add).
+Removed top 3 bits (of 7) from port B of cell tt_um_soc_pmc.$flatten\u_regs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:50$244 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$procmux$531_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$procmux$530_CMP0 ($eq).
+Removed top 2 bits (of 3) from mux cell tt_um_soc_pmc.$flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:275$239 ($mux).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$222 ($ge).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$220 ($le).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$219 ($ge).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$181 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$177 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$175 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$173 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$171 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$170 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:226$168 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1276_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1247_CMP0 ($eq).
+Removed top 2 bits (of 4) from mux cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1181 ($mux).
+Removed top 3 bits (of 4) from mux cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1130 ($mux).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1115_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1088_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1087_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$procmux$1086_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:213$87 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:212$85 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:198$83 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:181$82 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:166$78 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:166$77 ($eq).
+Removed top 1 bits (of 2) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:148$73 ($eq).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$ne$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:88$58 ($ne).
+Removed top 1 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:88$57 ($eq).
+Removed top 2 bits (of 4) from port B of cell tt_um_soc_pmc.$flatten\u_dvfs.$ne$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:86$55 ($ne).
+Removed top 1 bits (of 3) from mux cell tt_um_soc_pmc.$flatten\u_div.$procmux$1384 ($pmux).
+Removed top 1 bits (of 2) from port B of cell tt_um_soc_pmc.$flatten\u_div.$procmux$1385_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell tt_um_soc_pmc.$flatten\u_div.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:21$22 ($eq).
+Removed top 1 bits (of 6) from FF cell tt_um_soc_pmc.$auto$ff.cc:337:slice$1519 ($sdffe).
+Removed top 1 bits (of 5) from FF cell tt_um_soc_pmc.$auto$ff.cc:337:slice$1519 ($sdffe).
+Removed top 2 bits (of 4) from wire tt_um_soc_pmc.$flatten\u_dvfs.$13\next_state[3:0].
+Removed top 3 bits (of 4) from wire tt_um_soc_pmc.$flatten\u_dvfs.$18\next_state[3:0].
+Removed top 2 bits (of 3) from wire tt_um_soc_pmc.$flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:275$239_Y.
+
+80. Executing PEEPOPT pass (run peephole optimizers).
+
+81. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+82. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module tt_um_soc_pmc:
+  creating $macc model for $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:94$10 ($add).
+  creating $macc model for $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:96$11 ($add).
+  creating $macc model for $flatten\u_div.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:34$26 ($add).
+  creating $macc model for $flatten\u_dvfs.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$284 ($sub).
+  creating $macc model for $flatten\u_fsm.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$279 ($sub).
+  creating $macc model for $flatten\u_regs.\u_energy.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:16$272 ($add).
+  creating $macc model for $flatten\u_regs.\u_flt.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:24$271 ($add).
+  creating $macc model for $flatten\u_spi.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:81$258 ($add).
+  creating $alu model for $macc $flatten\u_spi.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:81$258.
+  creating $alu model for $macc $flatten\u_regs.\u_flt.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:24$271.
+  creating $alu model for $macc $flatten\u_regs.\u_energy.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:16$272.
+  creating $alu model for $macc $flatten\u_fsm.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$279.
+  creating $alu model for $macc $flatten\u_dvfs.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$284.
+  creating $alu model for $macc $flatten\u_div.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:34$26.
+  creating $alu model for $macc $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:96$11.
+  creating $alu model for $macc $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:94$10.
+  creating $alu model for $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$219 ($ge): new $alu
+  creating $alu model for $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$222 ($ge): new $alu
+  creating $alu model for $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$220 ($le): new $alu
+  creating $alu model for $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$223 ($le): new $alu
+  creating $alu model for $flatten\u_spi.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:103$263 ($ge): new $alu
+  creating $alu model for $flatten\u_spi.$lt$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:83$259 ($lt): merged with $flatten\u_spi.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:103$263.
+  creating $alu model for $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$170 ($eq): merged with $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$219.
+  creating $alu model for $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$175 ($eq): merged with $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$220.
+  creating $alu model for $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$181 ($eq): merged with $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$222.
+  creating $alu model for $flatten\u_fsm.$procmux$1065_CMP0 ($eq): merged with $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$223.
+  creating $alu cell for $flatten\u_spi.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:103$263, $flatten\u_spi.$lt$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:83$259: $auto$alumacc.cc:512:replace_alu$1619
+  creating $alu cell for $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$223, $flatten\u_fsm.$procmux$1065_CMP0: $auto$alumacc.cc:512:replace_alu$1632
+  creating $alu cell for $flatten\u_fsm.$le$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$220, $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$175: $auto$alumacc.cc:512:replace_alu$1641
+  creating $alu cell for $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:256$222, $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:236$181: $auto$alumacc.cc:512:replace_alu$1650
+  creating $alu cell for $flatten\u_fsm.$ge$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:255$219, $flatten\u_fsm.$eq$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:235$170: $auto$alumacc.cc:512:replace_alu$1663
+  creating $alu cell for $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:94$10: $auto$alumacc.cc:512:replace_alu$1676
+  creating $alu cell for $add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:96$11: $auto$alumacc.cc:512:replace_alu$1679
+  creating $alu cell for $flatten\u_div.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:34$26: $auto$alumacc.cc:512:replace_alu$1682
+  creating $alu cell for $flatten\u_dvfs.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$284: $auto$alumacc.cc:512:replace_alu$1685
+  creating $alu cell for $flatten\u_fsm.\u_timer.$sub$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:22$279: $auto$alumacc.cc:512:replace_alu$1688
+  creating $alu cell for $flatten\u_regs.\u_energy.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:16$272: $auto$alumacc.cc:512:replace_alu$1691
+  creating $alu cell for $flatten\u_regs.\u_flt.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:24$271: $auto$alumacc.cc:512:replace_alu$1694
+  creating $alu cell for $flatten\u_spi.$add$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:81$258: $auto$alumacc.cc:512:replace_alu$1697
+  created 13 $alu and 0 $macc cells.
+
+83. Executing SHARE pass (SAT-based resource sharing).
+
+84. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~1 debug messages>
+
+85. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 397 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+86. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+87. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+88. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 397 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+89. Executing OPT_DFF pass (perform DFF optimizations).
+
+90. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+91. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+92. Rerunning OPT passes. (Maybe there is more to do…)
+
+93. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~117 debug messages>
+
+94. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+95. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 397 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+96. Executing OPT_DFF pass (perform DFF optimizations).
+
+97. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+98. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+99. Executing MEMORY pass.
+
+99.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+99.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+99.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+99.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+99.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287'[0] in module `\tt_um_soc_pmc': no output FF found.
+Checking read port address `$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287'[0] in module `\tt_um_soc_pmc': no address FF found.
+
+99.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+99.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+99.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+99.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+99.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+100. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+101. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~22 debug messages>
+
+102. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 391 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 390 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+103. Executing OPT_DFF pass (perform DFF optimizations).
+
+104. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 17 unused wires.
+<suppressed ~1 debug messages>
+
+105. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory $flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287 in module \tt_um_soc_pmc:
+  created 16 $dff cells and 0 static cells of width 9.
+  read interface: 0 $dff and 15 $mux cells.
+  write interface: 0 write mux blocks.
+
+106. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~3 debug messages>
+
+107. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 401 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+108. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~112 debug messages>
+
+109. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][3]$1744:
+      Old ports: A=9'000010101, B=9'011011111, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728
+      New ports: A=1'0, B=1'1, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1]
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [8:2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [0] } = { 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] 2'01 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] 2'11 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][2]$1741:
+      Old ports: A=9'000101101, B=9'001000111, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727
+      New ports: A=2'10, B=2'01, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [1] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [8:4] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [0] } = { 2'00 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [1] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [3] 3'011 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][1]$1738:
+      Old ports: A=9'000010101, B=9'001100100, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [0] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [8:6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [4:1] } = { 2'00 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [0] 3'010 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][0]$1735:
+      Old ports: A=9'000010101, B=9'000100001, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724
+      New ports: A=2'01, B=2'10, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [2] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [8:6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [4:3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [1:0] } = { 3'000 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [2] 3'001 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][6]$1753:
+      Old ports: A=9'001000100, B=9'001101010, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733
+      New ports: A=2'10, B=2'01, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [2:1]
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [8:3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [0] } = { 3'001 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [1] 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\u_dvfs.$procmux$1108:
+      Old ports: A=7'0010000, B=7'1000000, Y=\u_dvfs.u_timer.value
+      New ports: A=2'01, B=2'10, Y={ \u_dvfs.u_timer.value [6] \u_dvfs.u_timer.value [4] }
+      New connections: { \u_dvfs.u_timer.value [5] \u_dvfs.u_timer.value [3:0] } = 5'00000
+    Consolidated identical input bits for $mux cell $flatten\u_dvfs.$procmux$1143:
+      Old ports: A={ 3'000 $auto$wreduce.cc:514:run$1612 [0] }, B=4'0111, Y=$flatten\u_dvfs.$17\next_state[3:0]
+      New ports: A={ 1'0 $auto$wreduce.cc:514:run$1612 [0] }, B=2'11, Y=$flatten\u_dvfs.$17\next_state[3:0] [1:0]
+      New connections: $flatten\u_dvfs.$17\next_state[3:0] [3:2] = { 1'0 $flatten\u_dvfs.$17\next_state[3:0] [1] }
+    Consolidated identical input bits for $pmux cell $flatten\u_fsm.$procmux$529:
+      Old ports: A=6'010100, B=12'010000100000, Y=$flatten\u_fsm.$1\tmr_val[5:0]
+      New ports: A=3'011, B=6'010100, Y={ $flatten\u_fsm.$1\tmr_val[5:0] [5:4] $flatten\u_fsm.$1\tmr_val[5:0] [2] }
+      New connections: { $flatten\u_fsm.$1\tmr_val[5:0] [3] $flatten\u_fsm.$1\tmr_val[5:0] [1:0] } = 3'000
+    Consolidated identical input bits for $mux cell $flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229:
+      Old ports: A=3'110, B=3'000, Y=$flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229_Y
+      New ports: A=1'1, B=1'0, Y=$flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229_Y [1]
+      New connections: { $flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229_Y [2] $flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229_Y [0] } = { $flatten\u_fsm.$ternary$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:266$229_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][3][7]$1756:
+      Old ports: A=9'000010101, B=9'101001101, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734
+      New ports: A=2'10, B=2'01, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [4:3]
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [8:5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [2:0] } = { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [3] 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [3] 4'0101 }
+  Optimizing cells in module \tt_um_soc_pmc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$1732:
+      Old ports: A=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733, B=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722
+      New ports: A={ 3'010 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [1] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$a$1733 [2:1] 1'0 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$b$1734 [4:3] 3'101 }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [4:0] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [7] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [5] } = { 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$1726:
+      Old ports: A=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727, B=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719
+      New ports: A={ 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [3] 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [1] }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] 2'01 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$b$1728 [1] }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [7] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [5:3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [1] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [0] } = { 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [1] 2'11 }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$1723:
+      Old ports: A=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724, B=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718
+      New ports: A={ 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [2] 1'1 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [0] 1'1 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$b$1725 [0] }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [6:4] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [0] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [8:7] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [3] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [1] } = 4'0000
+    Consolidated identical input bits for $mux cell $flatten\u_fsm.$procmux$523:
+      Old ports: A=$flatten\u_fsm.$1\tmr_val[5:0], B=6'100000, Y=\u_fsm.u_timer.value
+      New ports: A={ $flatten\u_fsm.$1\tmr_val[5:0] [5:4] $flatten\u_fsm.$1\tmr_val[5:0] [2] }, B=3'100, Y={ \u_fsm.u_timer.value [5:4] \u_fsm.u_timer.value [2] }
+      New connections: { \u_fsm.u_timer.value [3] \u_fsm.u_timer.value [1:0] } = 3'000
+  Optimizing cells in module \tt_um_soc_pmc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$1720:
+      Old ports: A=9'000010101, B=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716
+      New ports: A=7'0010101, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [4:0] }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [4:0] }
+      New connections: { $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [7] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [5] } = { 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$b$1716 [1] }
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$1717:
+      Old ports: A=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718, B=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$a$1715
+      New ports: A={ 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [6:4] 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [2] 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [0] }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [7] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [1] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [5:3] 1'1 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$b$1719 [1] 1'1 }, Y=$memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$a$1715 [7:0]
+      New connections: $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][0][0]$a$1715 [8] = 1'0
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 16 changes.
+
+110. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 401 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 398 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+111. Executing OPT_SHARE pass.
+
+112. Executing OPT_DFF pass (perform DFF optimizations).
+
+113. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 22 unused wires.
+<suppressed ~1 debug messages>
+
+114. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~2 debug messages>
+
+115. Rerunning OPT passes. (Maybe there is more to do…)
+
+116. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~112 debug messages>
+
+117. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$1723:
+      Old ports: A={ 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5:4] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [4] 1'1 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5:4] 1'1 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [4] }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [6:4] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [0] }
+      New ports: A={ 1'0 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [4] 1'1 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5] 1'1 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [4] }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [0] }
+      New connections: $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][0]$a$1718 [5:4] = $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][0]$a$1724 [5:4]
+    Consolidated identical input bits for $mux cell $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][3]$1732:
+      Old ports: A={ 3'010 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6:5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6] 1'0 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6:5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6] 3'101 }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [4:2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [0] }
+      New ports: A={ 3'010 $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6] 1'0 }, B={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6:5] 3'101 }, Y={ $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [8] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [6] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [4] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [2] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [5] $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [0] }
+      New connections: $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][1][1]$b$1722 [3] = $memory$flatten\u_pwr.$auto$proc_rom.cc:155:do_switch$287$rdmux[0][2][1]$a$1727 [6]
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 2 changes.
+
+118. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 397 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+119. Executing OPT_SHARE pass.
+
+120. Executing OPT_DFF pass (perform DFF optimizations).
+
+121. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+122. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+123. Rerunning OPT passes. (Maybe there is more to do…)
+
+124. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~112 debug messages>
+
+125. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+126. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 397 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+127. Executing OPT_SHARE pass.
+
+128. Executing OPT_DFF pass (perform DFF optimizations).
+
+129. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+130. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+131. Executing TECHMAP pass (map to technology primitives).
+
+131.1. Executing Verilog-2005 frontend: /nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/nix/store/f1q0w7rd0a4ny4hqvfxlhs4cmariidcy-yosys-0.62/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+131.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using template $paramod$32a7b7b86c07519b7537abc18e96f0331f97914d\_90_alu for cells of type $alu.
+Using template $paramod$cdae3353b27ab850babf0dd0bd8137257ebea1f2\_90_alu for cells of type $alu.
+Using template $paramod$a04dd9d4d8b430140c4ff94b50470fb380fda2a0\_90_alu for cells of type $alu.
+Using template $paramod$10ed987432f06055e5279101f9ec60a49861b43c\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$8742280fdebca84e1c87f2a86ed84f62d558f4cc\_90_alu for cells of type $alu.
+Using template $paramod$f956edc9fe4df758d9fdb10bfc518a364c99e75e\_90_alu for cells of type $alu.
+Using template $paramod$ba698a254f9a5947e85cbe7beae6b161eefc5386\_90_alu for cells of type $alu.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$fc972a7a46956c1788f3cb5257b53c8f1df2d0cc\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $logic_or.
+Using template $paramod$72f7795a18b8bd21d2def9f98cbb7d0e4ff65a7f\_90_pmux for cells of type $pmux.
+Using template $paramod$73c1c7322faaaa595331a8d8d336d7d573593385\_90_pmux for cells of type $pmux.
+Using template $paramod$32e7c4d6f92ff4337599ece53082d2e88a82a9f2\_90_pmux for cells of type $pmux.
+Using template $paramod$b6ec48645094baeb70d6b93add0cdbbe7498ad3c\_90_pmux for cells of type $pmux.
+Using template $paramod$9174beaf0f44375ab754acac146039d243ace676\_90_pmux for cells of type $pmux.
+Using template $paramod$068ad458e7761d78e5eed8238508872e7b0aef95\_90_pmux for cells of type $pmux.
+Using template $paramod$521ce43182eecb9f60c72393a788160d2c356bf5\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000100 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000100 for cells of type $lcu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000001 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000011 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000001000 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000001000 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000111 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000111 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000110 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000110 for cells of type $lcu.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000010001 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000010001 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~2203 debug messages>
+
+132. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~888 debug messages>
+
+133. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 1623 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1472 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1416 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1406 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1404 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1403 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1402 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~663 debug messages>
+Removed a total of 221 cells.
+
+134. Executing OPT_DFF pass (perform DFF optimizations).
+
+135. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 60 unused cells and 1099 unused wires.
+<suppressed ~61 debug messages>
+
+136. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+137. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 1342 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+138. Executing OPT_DFF pass (perform DFF optimizations).
+
+139. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+140. Executing ABC pass (technology mapping using ABC).
+
+140.1. Extracting gate netlist of module `\tt_um_soc_pmc' to `<abc-temp-dir>/input.blif'..
+
+140.1.1. Executed ABC.
+Extracted 1150 gates and 1289 wires to a netlist network with 137 inputs and 120 outputs.
+Running ABC script: <abc-temp-dir>/abc.script
+ABC: ======== ABC command line "source <abc-temp-dir>/abc.script"
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library /tmp/yosys-abc-JAOYSg/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+140.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:       53
+ABC RESULTS:            ANDNOT cells:      375
+ABC RESULTS:               MUX cells:       35
+ABC RESULTS:              NAND cells:       49
+ABC RESULTS:               NOR cells:       78
+ABC RESULTS:               NOT cells:       43
+ABC RESULTS:                OR cells:      280
+ABC RESULTS:             ORNOT cells:       52
+ABC RESULTS:              XNOR cells:       13
+ABC RESULTS:               XOR cells:       58
+ABC RESULTS:        internal signals:     1032
+ABC RESULTS:           input signals:      137
+ABC RESULTS:          output signals:      120
+Removing temp directory.
+Removing global temp directory.
+
+141. Executing OPT pass (performing simple optimizations).
+
+141.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~24 debug messages>
+
+141.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 1228 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Computing hashes of 1220 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+141.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+141.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 3 unused cells and 720 unused wires.
+<suppressed ~58 debug messages>
+
+141.5. Finished fast OPT passes.
+
+142. Executing HIERARCHY pass (managing design hierarchy).
+
+142.1. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+
+142.2. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Removed 0 unused modules.
+
+143. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_soc_pmc...
+Found and reported 0 problems.
+
+144. Printing statistics.
+
+=== tt_um_soc_pmc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1200 wires
+     1520 wire bits
+      222 public wires
+      496 public wire bits
+        8 ports
+       43 port bits
+     1217 cells
+      373   $_ANDNOT_
+       52   $_AND_
+       35   $_MUX_
+       49   $_NAND_
+       74   $_NOR_
+       40   $_NOT_
+       51   $_ORNOT_
+      280   $_OR_
+        2   $_SDFFE_PN0N_
+       98   $_SDFFE_PN0P_
+       21   $_SDFFE_PP0P_
+       38   $_SDFF_PN0_
+        8   $_SDFF_PN1_
+        4   $_SDFF_PP0_
+       13   $_XNOR_
+       58   $_XOR_
+       21   $scopeinfo
+
+145. Executing OPT pass (performing simple optimizations).
+
+145.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+145.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 1217 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+145.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \tt_um_soc_pmc..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+145.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \tt_um_soc_pmc.
+Performed a total of 0 changes.
+
+145.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\tt_um_soc_pmc'.
+Computing hashes of 1217 cells of `\tt_um_soc_pmc'.
+Finding duplicate cells in `\tt_um_soc_pmc'.
+Removed a total of 0 cells.
+
+145.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+145.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+
+145.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+
+145.9. Finished fast OPT passes. (There is nothing left to do.)
+
+146. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 21 unused cells and 135 unused wires.
+<suppressed ~156 debug messages>
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/294b66a99bbe40779c403975036b2cbf.lib ",
+   "modules": {
+      "\\tt_um_soc_pmc": {
+         "num_wires":         1065,
+         "num_wire_bits":     1282,
+         "num_pub_wires":     87,
+         "num_pub_wire_bits": 258,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1196,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 373,
+            "$_AND_": 52,
+            "$_MUX_": 35,
+            "$_NAND_": 49,
+            "$_NOR_": 74,
+            "$_NOT_": 40,
+            "$_ORNOT_": 51,
+            "$_OR_": 280,
+            "$_SDFFE_PN0N_": 2,
+            "$_SDFFE_PN0P_": 98,
+            "$_SDFFE_PP0P_": 21,
+            "$_SDFF_PN0_": 38,
+            "$_SDFF_PN1_": 8,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 13,
+            "$_XOR_": 58
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1065,
+         "num_wire_bits":     1282,
+         "num_pub_wires":     87,
+         "num_pub_wire_bits": 258,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1196,
+         "num_submodules":       0,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 373,
+            "$_AND_": 52,
+            "$_MUX_": 35,
+            "$_NAND_": 49,
+            "$_NOR_": 74,
+            "$_NOT_": 40,
+            "$_ORNOT_": 51,
+            "$_OR_": 280,
+            "$_SDFFE_PN0N_": 2,
+            "$_SDFFE_PN0P_": 98,
+            "$_SDFFE_PP0P_": 21,
+            "$_SDFF_PN0_": 38,
+            "$_SDFF_PN1_": 8,
+            "$_SDFF_PP0_": 4,
+            "$_XNOR_": 13,
+            "$_XOR_": 58
+         }
+      }
+}
+
+147. Printing statistics.
+
+=== tt_um_soc_pmc ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     1065 wires
+     1282 wire bits
+       87 public wires
+      258 public wire bits
+        8 ports
+       43 port bits
+     1196 cells
+      373   $_ANDNOT_
+       52   $_AND_
+       35   $_MUX_
+       49   $_NAND_
+       74   $_NOR_
+       40   $_NOT_
+       51   $_ORNOT_
+      280   $_OR_
+        2   $_SDFFE_PN0N_
+       98   $_SDFFE_PN0P_
+       21   $_SDFFE_PP0P_
+       38   $_SDFF_PN0_
+        8   $_SDFF_PN1_
+        4   $_SDFF_PP0_
+       13   $_XNOR_
+       58   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_SDFFE_PN0N_ is unknown!
+   Area for cell type $_SDFFE_PN0P_ is unknown!
+   Area for cell type $_SDFFE_PP0P_ is unknown!
+   Area for cell type $_SDFF_PN0_ is unknown!
+   Area for cell type $_SDFF_PN1_ is unknown!
+   Area for cell type $_SDFF_PP0_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+[INFO] Applying tri-state buffer mapping from '/home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v'…
+
+148. Executing TECHMAP pass (map to technology primitives).
+
+148.1. Executing Verilog-2005 frontend: /home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v
+Parsing Verilog input from `/home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/tribuff_map.v' to AST representation.
+Generating RTLIL representation for module `$_TBUF_'.
+Successfully finished Verilog frontend.
+
+148.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+149. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+[INFO] Applying latch mapping from '/home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v'…
+
+150. Executing TECHMAP pass (map to technology primitives).
+
+150.1. Executing Verilog-2005 frontend: /home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v
+Parsing Verilog input from `/home/ubuntu/.ciel/ciel/sky130/versions/8afc8346a57fe1ab7934ba5a6056ea8b43078e71/sky130A/libs.tech/openlane/sky130_fd_sc_hd/latch_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Successfully finished Verilog frontend.
+
+150.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+151. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+152. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell sky130_fd_sc_hd__dfxtp_2 (noninv, pins=3, area=21.27) is a direct match for cell type $_DFF_P_.
+  cell sky130_fd_sc_hd__dfrtp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN0_.
+  cell sky130_fd_sc_hd__dfstp_2 (noninv, pins=4, area=26.28) is a direct match for cell type $_DFF_PN1_.
+  cell sky130_fd_sc_hd__dfbbn_2 (noninv, pins=6, area=35.03) is a direct match for cell type $_DFFSR_NNN_.
+  final dff cell mappings:
+    unmapped dff cell: $_DFF_N_
+    \sky130_fd_sc_hd__dfxtp_2 _DFF_P_ (.CLK( C), .D( D), .Q( Q));
+    unmapped dff cell: $_DFF_NN0_
+    unmapped dff cell: $_DFF_NN1_
+    unmapped dff cell: $_DFF_NP0_
+    unmapped dff cell: $_DFF_NP1_
+    \sky130_fd_sc_hd__dfrtp_2 _DFF_PN0_ (.CLK( C), .D( D), .Q( Q), .RESET_B( R));
+    \sky130_fd_sc_hd__dfstp_2 _DFF_PN1_ (.CLK( C), .D( D), .Q( Q), .SET_B( R));
+    unmapped dff cell: $_DFF_PP0_
+    unmapped dff cell: $_DFF_PP1_
+    unmapped dff cell: $_DFFE_NN_
+    unmapped dff cell: $_DFFE_NP_
+    unmapped dff cell: $_DFFE_PN_
+    unmapped dff cell: $_DFFE_PP_
+    \sky130_fd_sc_hd__dfbbn_2 _DFFSR_NNN_ (.CLK_N( C), .D( D), .Q( Q), .Q_N(~Q), .RESET_B( R), .SET_B( S));
+    unmapped dff cell: $_DFFSR_NNP_
+    unmapped dff cell: $_DFFSR_NPN_
+    unmapped dff cell: $_DFFSR_NPP_
+    unmapped dff cell: $_DFFSR_PNN_
+    unmapped dff cell: $_DFFSR_PNP_
+    unmapped dff cell: $_DFFSR_PPN_
+    unmapped dff cell: $_DFFSR_PPP_
+
+152.1. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+Mapping DFF cells in module `\tt_um_soc_pmc':
+  mapped 171 $_DFF_P_ cells to \sky130_fd_sc_hd__dfxtp_2 cells.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/294b66a99bbe40779c403975036b2cbf.lib ",
+   "modules": {
+      "\\tt_um_soc_pmc": {
+         "num_wires":         1357,
+         "num_wire_bits":     1574,
+         "num_pub_wires":     87,
+         "num_pub_wire_bits": 258,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1488,
+         "num_submodules":       0,
+         "area":              3637.238400,
+         "sequential_area":    3637.238400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 373,
+            "$_AND_": 52,
+            "$_MUX_": 327,
+            "$_NAND_": 49,
+            "$_NOR_": 74,
+            "$_NOT_": 40,
+            "$_ORNOT_": 51,
+            "$_OR_": 280,
+            "$_XNOR_": 13,
+            "$_XOR_": 58,
+            "sky130_fd_sc_hd__dfxtp_2": 171
+         }
+      }
+   },
+      "design": {
+         "num_wires":         1357,
+         "num_wire_bits":     1574,
+         "num_pub_wires":     87,
+         "num_pub_wire_bits": 258,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         1488,
+         "num_submodules":       0,
+         "area":              3637.238400,
+         "sequential_area":    3637.238400,
+         "num_cells_by_type": {
+            "$_ANDNOT_": 373,
+            "$_AND_": 52,
+            "$_MUX_": 327,
+            "$_NAND_": 49,
+            "$_NOR_": 74,
+            "$_NOT_": 40,
+            "$_ORNOT_": 51,
+            "$_OR_": 280,
+            "$_XNOR_": 13,
+            "$_XOR_": 58,
+            "sky130_fd_sc_hd__dfxtp_2": 171
+         }
+      }
+}
+
+153. Printing statistics.
+
+=== tt_um_soc_pmc ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+     1357        - wires
+     1574        - wire bits
+       87        - public wires
+      258        - public wire bits
+        8        - ports
+       43        - port bits
+     1488 3.64E+03 cells
+      373        -   $_ANDNOT_
+       52        -   $_AND_
+      327        -   $_MUX_
+       49        -   $_NAND_
+       74        -   $_NOR_
+       40        -   $_NOT_
+       51        -   $_ORNOT_
+      280        -   $_OR_
+       13        -   $_XNOR_
+       58        -   $_XOR_
+      171 3.64E+03   sky130_fd_sc_hd__dfxtp_2
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_MUX_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_NOT_ is unknown!
+   Area for cell type $_ORNOT_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
+   Chip area for module '\tt_um_soc_pmc': 3637.238400
+     of which used for sequential elements: 3637.238400 (100.00%)
+
+[INFO] Using generated ABC script '/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/06-yosys-synthesis/AREA_0.abc'…
+
+154. Executing ABC pass (technology mapping using ABC).
+
+154.1. Extracting gate netlist of module `\tt_um_soc_pmc' to `/tmp/yosys-abc-tGGBXP/input.blif'..
+
+154.1.1. Executed ABC.
+Extracted 1317 gates and 1505 wires to a netlist network with 186 inputs and 178 outputs.
+Running ABC script: /tmp/yosys-abc-tGGBXP/abc.script
+ABC: ======== ABC command line "source /tmp/yosys-abc-tGGBXP/abc.script"
+ABC: + read_blif /tmp/yosys-abc-tGGBXP/input.blif 
+ABC: + read_lib -w /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/294b66a99bbe40779c403975036b2cbf.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.03 sec
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfbbn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfrtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfsbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfstp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxbp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dfxtp_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_1".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_2".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtn_4".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "sky130_fd_sc_hd__dlxtp_1".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_2".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_4".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "sky130_fd_sc_hd__ebufn_8".
+ABC: Library "sky130_fd_sc_hd__tt_025C_1v80" from "/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/294b66a99bbe40779c403975036b2cbf.lib" has 175 cells (17 skipped: 14 seq; 3 tri-state; 0 no func; 0 dont_use; 0 with 2 outputs; 0 with 3+ outputs).  Time =     0.05 sec
+ABC: Memory =    9.54 MB. Time =     0.05 sec
+ABC: Warning: Detected 2 multi-output cells (for example, "sky130_fd_sc_hd__fa_1").
+ABC: + read_constr -v /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/06-yosys-synthesis/synthesis.abc.sdc 
+ABC: Setting driving cell to be "sky130_fd_sc_hd__inv_2/Y".
+ABC: Setting output load to be 33.442001.
+ABC: + source /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/06-yosys-synthesis/AREA_0.abc 
+ABC: Error: The network is combinational.
+ABC: Cannot find the default PI driving cell (sky130_fd_sc_hd__inv_2/Y) in the library.
+ABC: WireLoad = "none"  Gates =    650 (  2.9 %)   Cap = 13.2 ff (  2.6 %)   Area =     5696.71 ( 91.5 %)   Delay =  5066.43 ps  (  3.7 %)               
+ABC: Path  0 --     108 : 0    2 pi                       A =   0.00  Df =   0.0   -0.0 ps  S =   0.0 ps  Cin =  0.0 ff  Cout =  10.9 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --     417 : 4    3 sky130_fd_sc_hd__or4_2   A =   8.76  Df = 714.8 -583.4 ps  S = 146.1 ps  Cin =  1.5 ff  Cout =  14.7 ff  Cmax = 310.4 ff  G =  931  
+ABC: Path  2 --     418 : 3    4 sky130_fd_sc_hd__or3_2   A =   7.51  Df =1199.4 -920.2 ps  S = 108.8 ps  Cin =  1.5 ff  Cout =  12.3 ff  Cmax = 310.4 ff  G =  773  
+ABC: Path  3 --     420 : 2    4 sky130_fd_sc_hd__or2_2   A =   6.26  Df =1532.0-1108.8 ps  S =  82.9 ps  Cin =  1.5 ff  Cout =  13.3 ff  Cmax = 299.4 ff  G =  867  
+ABC: Path  4 --     435 : 4    5 sky130_fd_sc_hd__a31oi_2 A =  12.51  Df =1786.3-1010.7 ps  S = 267.4 ps  Cin =  4.4 ff  Cout =  15.5 ff  Cmax = 118.1 ff  G =  334  
+ABC: Path  5 --     535 : 3   12 sky130_fd_sc_hd__or3b_2  A =   8.76  Df =2098.3 -706.9 ps  S = 226.1 ps  Cin =  1.5 ff  Cout =  38.6 ff  Cmax = 269.2 ff  G = 2427  
+ABC: Path  6 --     552 : 2    7 sky130_fd_sc_hd__nor2_2  A =   6.26  Df =2211.8 -545.4 ps  S = 246.0 ps  Cin =  4.4 ff  Cout =  20.7 ff  Cmax = 141.9 ff  G =  445  
+ABC: Path  7 --     555 : 3    1 sky130_fd_sc_hd__and3_2  A =   7.51  Df =2409.4 -534.7 ps  S =  38.1 ps  Cin =  1.5 ff  Cout =   1.6 ff  Cmax = 309.5 ff  G =  100  
+ABC: Path  8 --     567 : 4    1 sky130_fd_sc_hd__or4b_2  A =  10.01  Df =3041.0 -150.4 ps  S = 106.7 ps  Cin =  1.5 ff  Cout =   4.7 ff  Cmax = 265.5 ff  G =  295  
+ABC: Path  9 --     568 : 3    4 sky130_fd_sc_hd__nor3_2  A =  10.01  Df =3339.8 -390.5 ps  S = 363.6 ps  Cin =  4.4 ff  Cout =  19.3 ff  Cmax =  92.5 ff  G =  424  
+ABC: Path 10 --     597 : 2    1 sky130_fd_sc_hd__xnor2_2 A =  16.27  Df =3564.7 -515.2 ps  S =  85.3 ps  Cin =  8.5 ff  Cout =   1.5 ff  Cmax = 121.8 ff  G =   16  
+ABC: Path 11 --     603 : 4    2 sky130_fd_sc_hd__or4_2   A =   8.76  Df =4245.3-1059.7 ps  S = 116.2 ps  Cin =  1.5 ff  Cout =   7.2 ff  Cmax = 310.4 ff  G =  450  
+ABC: Path 12 --     604 : 2    7 sky130_fd_sc_hd__nor2_2  A =   6.26  Df =4514.9-1261.2 ps  S = 295.9 ps  Cin =  4.4 ff  Cout =  25.7 ff  Cmax = 141.9 ff  G =  560  
+ABC: Path 13 --     605 : 2    2 sky130_fd_sc_hd__nand2_2 A =   6.26  Df =4620.2-1266.9 ps  S =  74.3 ps  Cin =  4.4 ff  Cout =   9.4 ff  Cmax = 295.7 ff  G =  197  
+ABC: Path 14 --     606 : 3    1 sky130_fd_sc_hd__nor3_2  A =  10.01  Df =5066.4-1618.0 ps  S = 576.6 ps  Cin =  4.4 ff  Cout =  33.4 ff  Cmax =  92.5 ff  G =  765  
+ABC: Start-point = pi107 (\u_dvfs.u_timer.cnt [3]).  End-point = po37 ($auto$rtlil.cc:3583:MuxGate$6392).
+ABC: netlist                       : i/o =  186/  178  lat =    0  nd =   650  edge =   1874  area =5697.80  delay =16.00  lev = 16
+ABC: + write_blif /tmp/yosys-abc-tGGBXP/output.blif 
+
+154.1.2. Re-integrating ABC results.
+ABC RESULTS:          _const0_ cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a211o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__a211oi_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a21bo_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__a21boi_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a21o_2 cells:       17
+ABC RESULTS:   sky130_fd_sc_hd__a21oi_2 cells:       27
+ABC RESULTS:   sky130_fd_sc_hd__a221o_2 cells:       14
+ABC RESULTS:   sky130_fd_sc_hd__a221oi_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a22o_2 cells:       21
+ABC RESULTS:   sky130_fd_sc_hd__a2bb2o_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__a311o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a31o_2 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__a31oi_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__a32o_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__a41o_2 cells:        5
+ABC RESULTS:   sky130_fd_sc_hd__and2_2 cells:       63
+ABC RESULTS:   sky130_fd_sc_hd__and2b_2 cells:       10
+ABC RESULTS:   sky130_fd_sc_hd__and3_2 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__and3b_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__and4_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__and4b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__and4bb_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__inv_2 cells:       19
+ABC RESULTS:   sky130_fd_sc_hd__mux2_1 cells:       13
+ABC RESULTS:   sky130_fd_sc_hd__nand2_2 cells:       34
+ABC RESULTS:   sky130_fd_sc_hd__nand2b_2 cells:       22
+ABC RESULTS:   sky130_fd_sc_hd__nand3_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__nand3b_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__nor2_2 cells:       39
+ABC RESULTS:   sky130_fd_sc_hd__nor3_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__nor3b_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__nor4_2 cells:        2
+ABC RESULTS:   sky130_fd_sc_hd__o211a_2 cells:       56
+ABC RESULTS:   sky130_fd_sc_hd__o211ai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o21a_2 cells:       16
+ABC RESULTS:   sky130_fd_sc_hd__o21ai_2 cells:       28
+ABC RESULTS:   sky130_fd_sc_hd__o21ba_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__o21bai_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o221a_2 cells:        9
+ABC RESULTS:   sky130_fd_sc_hd__o22a_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__o2bb2a_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__o311a_2 cells:        4
+ABC RESULTS:   sky130_fd_sc_hd__o31a_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__o32a_2 cells:        3
+ABC RESULTS:   sky130_fd_sc_hd__or2_2 cells:       65
+ABC RESULTS:   sky130_fd_sc_hd__or3_2 cells:       11
+ABC RESULTS:   sky130_fd_sc_hd__or3b_2 cells:        6
+ABC RESULTS:   sky130_fd_sc_hd__or4_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__or4b_2 cells:        7
+ABC RESULTS:   sky130_fd_sc_hd__or4bb_2 cells:        1
+ABC RESULTS:   sky130_fd_sc_hd__xnor2_2 cells:       15
+ABC RESULTS:   sky130_fd_sc_hd__xor2_2 cells:       10
+ABC RESULTS:        internal signals:     1141
+ABC RESULTS:           input signals:      186
+ABC RESULTS:          output signals:      178
+Removing temp directory.
+Removing global temp directory.
+
+155. Executing SETUNDEF pass (replace undef values with defined constants).
+
+156. Executing HILOMAP pass (mapping to constant drivers).
+
+157. Executing SPLITNETS pass (splitting up multi-bit signals).
+
+158. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 8 unused cells and 1570 unused wires.
+<suppressed ~48 debug messages>
+
+159. Executing INSBUF pass (insert buffer cells for connected wires).
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7570: \spi_miso_oe -> \uio_oe [3]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7571: \spi_miso -> \uio_out [3]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7572: \in_throttled -> \uio_out [7]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7573: \en_a -> \uo_out [0]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7574: \en_b -> \uo_out [1]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7575: \en_c -> \uo_out [2]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7576: \clk_out_wire -> \uo_out [5]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7577: \in_fault -> \uo_out [6]
+Add tt_um_soc_pmc/$auto$insbuf.cc:97:execute$7578: \dvfs_enable -> \uo_out [7]
+
+160. Executing CHECK pass (checking for obvious problems).
+Checking module tt_um_soc_pmc...
+Found and reported 0 problems.
+{
+   "creator": "Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)",
+   "invocation": "stat -json -liberty /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/294b66a99bbe40779c403975036b2cbf.lib ",
+   "modules": {
+      "\\tt_um_soc_pmc": {
+         "num_wires":         827,
+         "num_wire_bits":     862,
+         "num_pub_wires":     184,
+         "num_pub_wire_bits": 219,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         843,
+         "num_submodules":       0,
+         "area":              9431.545600,
+         "sequential_area":    3637.238400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 5,
+            "sky130_fd_sc_hd__a211oi_2": 3,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_2": 2,
+            "sky130_fd_sc_hd__a21o_2": 17,
+            "sky130_fd_sc_hd__a21oi_2": 27,
+            "sky130_fd_sc_hd__a221o_2": 14,
+            "sky130_fd_sc_hd__a221oi_2": 1,
+            "sky130_fd_sc_hd__a22o_2": 21,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 2,
+            "sky130_fd_sc_hd__a31o_2": 13,
+            "sky130_fd_sc_hd__a31oi_2": 3,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__a41o_2": 5,
+            "sky130_fd_sc_hd__and2_2": 63,
+            "sky130_fd_sc_hd__and2b_2": 10,
+            "sky130_fd_sc_hd__and3_2": 28,
+            "sky130_fd_sc_hd__and3b_2": 16,
+            "sky130_fd_sc_hd__and4_2": 4,
+            "sky130_fd_sc_hd__and4b_2": 3,
+            "sky130_fd_sc_hd__and4bb_2": 2,
+            "sky130_fd_sc_hd__buf_2": 9,
+            "sky130_fd_sc_hd__conb_1": 14,
+            "sky130_fd_sc_hd__dfxtp_2": 171,
+            "sky130_fd_sc_hd__inv_2": 19,
+            "sky130_fd_sc_hd__mux2_1": 13,
+            "sky130_fd_sc_hd__nand2_2": 34,
+            "sky130_fd_sc_hd__nand2b_2": 22,
+            "sky130_fd_sc_hd__nand3_2": 6,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 39,
+            "sky130_fd_sc_hd__nor3_2": 7,
+            "sky130_fd_sc_hd__nor3b_2": 3,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__o211a_2": 56,
+            "sky130_fd_sc_hd__o211ai_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 16,
+            "sky130_fd_sc_hd__o21ai_2": 28,
+            "sky130_fd_sc_hd__o21ba_2": 3,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 9,
+            "sky130_fd_sc_hd__o22a_2": 7,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o311a_2": 4,
+            "sky130_fd_sc_hd__o31a_2": 6,
+            "sky130_fd_sc_hd__o32a_2": 3,
+            "sky130_fd_sc_hd__or2_2": 65,
+            "sky130_fd_sc_hd__or3_2": 11,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_2": 7,
+            "sky130_fd_sc_hd__or4b_2": 7,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 15,
+            "sky130_fd_sc_hd__xor2_2": 10
+         }
+      }
+   },
+      "design": {
+         "num_wires":         827,
+         "num_wire_bits":     862,
+         "num_pub_wires":     184,
+         "num_pub_wire_bits": 219,
+         "num_ports":         8,
+         "num_port_bits":     43,
+         "num_memories":      0,
+         "num_memory_bits":   0,
+         "num_processes":     0,
+         "num_cells":         843,
+         "num_submodules":       0,
+         "area":              9431.545600,
+         "sequential_area":    3637.238400,
+         "num_cells_by_type": {
+            "sky130_fd_sc_hd__a211o_2": 5,
+            "sky130_fd_sc_hd__a211oi_2": 3,
+            "sky130_fd_sc_hd__a21bo_2": 4,
+            "sky130_fd_sc_hd__a21boi_2": 2,
+            "sky130_fd_sc_hd__a21o_2": 17,
+            "sky130_fd_sc_hd__a21oi_2": 27,
+            "sky130_fd_sc_hd__a221o_2": 14,
+            "sky130_fd_sc_hd__a221oi_2": 1,
+            "sky130_fd_sc_hd__a22o_2": 21,
+            "sky130_fd_sc_hd__a2bb2o_2": 1,
+            "sky130_fd_sc_hd__a311o_2": 2,
+            "sky130_fd_sc_hd__a31o_2": 13,
+            "sky130_fd_sc_hd__a31oi_2": 3,
+            "sky130_fd_sc_hd__a32o_2": 2,
+            "sky130_fd_sc_hd__a41o_2": 5,
+            "sky130_fd_sc_hd__and2_2": 63,
+            "sky130_fd_sc_hd__and2b_2": 10,
+            "sky130_fd_sc_hd__and3_2": 28,
+            "sky130_fd_sc_hd__and3b_2": 16,
+            "sky130_fd_sc_hd__and4_2": 4,
+            "sky130_fd_sc_hd__and4b_2": 3,
+            "sky130_fd_sc_hd__and4bb_2": 2,
+            "sky130_fd_sc_hd__buf_2": 9,
+            "sky130_fd_sc_hd__conb_1": 14,
+            "sky130_fd_sc_hd__dfxtp_2": 171,
+            "sky130_fd_sc_hd__inv_2": 19,
+            "sky130_fd_sc_hd__mux2_1": 13,
+            "sky130_fd_sc_hd__nand2_2": 34,
+            "sky130_fd_sc_hd__nand2b_2": 22,
+            "sky130_fd_sc_hd__nand3_2": 6,
+            "sky130_fd_sc_hd__nand3b_2": 1,
+            "sky130_fd_sc_hd__nor2_2": 39,
+            "sky130_fd_sc_hd__nor3_2": 7,
+            "sky130_fd_sc_hd__nor3b_2": 3,
+            "sky130_fd_sc_hd__nor4_2": 2,
+            "sky130_fd_sc_hd__o211a_2": 56,
+            "sky130_fd_sc_hd__o211ai_2": 1,
+            "sky130_fd_sc_hd__o21a_2": 16,
+            "sky130_fd_sc_hd__o21ai_2": 28,
+            "sky130_fd_sc_hd__o21ba_2": 3,
+            "sky130_fd_sc_hd__o21bai_2": 1,
+            "sky130_fd_sc_hd__o221a_2": 9,
+            "sky130_fd_sc_hd__o22a_2": 7,
+            "sky130_fd_sc_hd__o2bb2a_2": 1,
+            "sky130_fd_sc_hd__o311a_2": 4,
+            "sky130_fd_sc_hd__o31a_2": 6,
+            "sky130_fd_sc_hd__o32a_2": 3,
+            "sky130_fd_sc_hd__or2_2": 65,
+            "sky130_fd_sc_hd__or3_2": 11,
+            "sky130_fd_sc_hd__or3b_2": 6,
+            "sky130_fd_sc_hd__or4_2": 7,
+            "sky130_fd_sc_hd__or4b_2": 7,
+            "sky130_fd_sc_hd__or4bb_2": 1,
+            "sky130_fd_sc_hd__xnor2_2": 15,
+            "sky130_fd_sc_hd__xor2_2": 10
+         }
+      }
+}
+
+161. Printing statistics.
+
+=== tt_um_soc_pmc ===
+
+        +----------Local Count, excluding submodules.
+        |        +-Local Area, excluding submodules.
+        |        | 
+      827        - wires
+      862        - wire bits
+      184        - public wires
+      219        - public wire bits
+        8        - ports
+       43        - port bits
+      843 9.43E+03 cells
+        5   50.048   sky130_fd_sc_hd__a211o_2
+        3   37.536   sky130_fd_sc_hd__a211oi_2
+        4   40.038   sky130_fd_sc_hd__a21bo_2
+        2   22.522   sky130_fd_sc_hd__a21boi_2
+       17  148.893   sky130_fd_sc_hd__a21o_2
+       27  236.477   sky130_fd_sc_hd__a21oi_2
+       14  157.651   sky130_fd_sc_hd__a221o_2
+        1   15.014   sky130_fd_sc_hd__a221oi_2
+       21  210.202   sky130_fd_sc_hd__a22o_2
+        1   11.261   sky130_fd_sc_hd__a2bb2o_2
+        2   22.522   sky130_fd_sc_hd__a311o_2
+       13  113.859   sky130_fd_sc_hd__a31o_2
+        3   37.536   sky130_fd_sc_hd__a31oi_2
+        2   22.522   sky130_fd_sc_hd__a32o_2
+        5   56.304   sky130_fd_sc_hd__a41o_2
+       63  472.954   sky130_fd_sc_hd__and2_2
+       10   87.584   sky130_fd_sc_hd__and2b_2
+       28  210.202   sky130_fd_sc_hd__and3_2
+       16  160.154   sky130_fd_sc_hd__and3b_2
+        4   40.038   sky130_fd_sc_hd__and4_2
+        3   33.782   sky130_fd_sc_hd__and4b_2
+        2   25.024   sky130_fd_sc_hd__and4bb_2
+        9   45.043   sky130_fd_sc_hd__buf_2
+       14    52.55   sky130_fd_sc_hd__conb_1
+      171 3.64E+03   sky130_fd_sc_hd__dfxtp_2
+       19   71.318   sky130_fd_sc_hd__inv_2
+       13   146.39   sky130_fd_sc_hd__mux2_1
+       34  212.704   sky130_fd_sc_hd__nand2_2
+       22  192.685   sky130_fd_sc_hd__nand2b_2
+        6   60.058   sky130_fd_sc_hd__nand3_2
+        1   11.261   sky130_fd_sc_hd__nand3b_2
+       39  243.984   sky130_fd_sc_hd__nor2_2
+        7   70.067   sky130_fd_sc_hd__nor3_2
+        3   37.536   sky130_fd_sc_hd__nor3b_2
+        2   25.024   sky130_fd_sc_hd__nor4_2
+       56  560.538   sky130_fd_sc_hd__o211a_2
+        1   12.512   sky130_fd_sc_hd__o211ai_2
+       16  140.134   sky130_fd_sc_hd__o21a_2
+       28  245.235   sky130_fd_sc_hd__o21ai_2
+        3   30.029   sky130_fd_sc_hd__o21ba_2
+        1   11.261   sky130_fd_sc_hd__o21bai_2
+        9  101.347   sky130_fd_sc_hd__o221a_2
+        7   70.067   sky130_fd_sc_hd__o22a_2
+        1   11.261   sky130_fd_sc_hd__o2bb2a_2
+        4   45.043   sky130_fd_sc_hd__o311a_2
+        6   60.058   sky130_fd_sc_hd__o31a_2
+        3   33.782   sky130_fd_sc_hd__o32a_2
+       65   406.64   sky130_fd_sc_hd__or2_2
+       11   82.579   sky130_fd_sc_hd__or3_2
+        6    52.55   sky130_fd_sc_hd__or3b_2
+        7   61.309   sky130_fd_sc_hd__or4_2
+        7   70.067   sky130_fd_sc_hd__or4b_2
+        1   12.512   sky130_fd_sc_hd__or4bb_2
+       15  243.984   sky130_fd_sc_hd__xnor2_2
+       10  162.656   sky130_fd_sc_hd__xor2_2
+
+   Chip area for module '\tt_um_soc_pmc': 9431.545600
+     of which used for sequential elements: 3637.238400 (38.56%)
+
+162. Executing Verilog backend.
+Dumping module `\tt_um_soc_pmc'.
+
+163. Executing JSON backend.

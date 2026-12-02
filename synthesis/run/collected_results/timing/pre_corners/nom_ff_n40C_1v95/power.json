@@ -1,0 +1,42 @@
+{
+  "report": "Power Analysis",
+  "corner": "nom_ff_n40C_1v95",
+  "total": {},
+  "breakdown": {
+    "Sequential": {
+      "internal_power_w": 0.0004325122,
+      "switching_power_w": 3.056221e-05,
+      "leakage_power_w": 3.438759e-09,
+      "total_power_w": 0.0004630779,
+      "percentage": "60.7%"
+    },
+    "Combinational": {
+      "internal_power_w": 0.000163866,
+      "switching_power_w": 0.0001365099,
+      "leakage_power_w": 7.038098e-09,
+      "total_power_w": 0.000300383,
+      "percentage": "39.3%"
+    },
+    "Clock": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    },
+    "Macro": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    },
+    "Pad": {
+      "internal_power_w": 0.0,
+      "switching_power_w": 0.0,
+      "leakage_power_w": 0.0,
+      "total_power_w": 0.0,
+      "percentage": "0.0%"
+    }
+  }
+}

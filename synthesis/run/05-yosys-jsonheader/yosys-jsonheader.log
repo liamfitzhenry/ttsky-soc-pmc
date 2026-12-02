@@ -1,0 +1,992 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.62 (git sha1 7326bb7d6641500ecb285c291a54a662cb1e76cf, clang++ 21.1.2 -fPIC -O3)
+
+1. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/18c40b41caf84b43a45a9839c937cbc4.bb.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/tmp/18c40b41caf84b43a45a9839c937cbc4.bb.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_20_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_40_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_60_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_80_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v' to AST representation.
+Storing AST representation for module `$abstract\tt_um_soc_pmc'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v' to AST representation.
+Storing AST representation for module `$abstract\pmc_regs'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v' to AST representation.
+Storing AST representation for module `$abstract\power_fsm'.
+Successfully finished Verilog frontend.
+
+5. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v' to AST representation.
+Storing AST representation for module `$abstract\dvfs_ctrl'.
+Successfully finished Verilog frontend.
+
+6. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v' to AST representation.
+Storing AST representation for module `$abstract\clk_div'.
+Successfully finished Verilog frontend.
+
+7. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v' to AST representation.
+Storing AST representation for module `$abstract\spi_slave'.
+Successfully finished Verilog frontend.
+
+8. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v' to AST representation.
+Storing AST representation for module `$abstract\power_monitor'.
+Successfully finished Verilog frontend.
+
+9. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v' to AST representation.
+Storing AST representation for module `$abstract\energy_acc'.
+Successfully finished Verilog frontend.
+
+10. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v' to AST representation.
+Storing AST representation for module `$abstract\fault_log'.
+Successfully finished Verilog frontend.
+
+11. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v' to AST representation.
+Storing AST representation for module `$abstract\timer'.
+Successfully finished Verilog frontend.
+
+12. Executing Verilog-2005 frontend: /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v
+Parsing SystemVerilog input from `/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v' to AST representation.
+Storing AST representation for module `$abstract\sync'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+14. Executing AST frontend in derive mode using pre-parsed AST for module `\tt_um_soc_pmc'.
+Generating RTLIL representation for module `\tt_um_soc_pmc'.
+
+14.1. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+
+14.2. Executing AST frontend in derive mode using pre-parsed AST for module `\power_monitor'.
+Generating RTLIL representation for module `\power_monitor'.
+
+14.3. Executing AST frontend in derive mode using pre-parsed AST for module `\clk_div'.
+Generating RTLIL representation for module `\clk_div'.
+
+14.4. Executing AST frontend in derive mode using pre-parsed AST for module `\dvfs_ctrl'.
+Generating RTLIL representation for module `\dvfs_ctrl'.
+
+14.5. Executing AST frontend in derive mode using pre-parsed AST for module `\power_fsm'.
+Generating RTLIL representation for module `\power_fsm'.
+
+14.6. Executing AST frontend in derive mode using pre-parsed AST for module `\pmc_regs'.
+Generating RTLIL representation for module `\pmc_regs'.
+
+14.7. Executing AST frontend in derive mode using pre-parsed AST for module `\spi_slave'.
+Generating RTLIL representation for module `\spi_slave'.
+Parameter \RESET_VAL = 1'0
+
+14.8. Executing AST frontend in derive mode using pre-parsed AST for module `\sync'.
+Parameter \RESET_VAL = 1'0
+Generating RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'1
+
+14.9. Executing AST frontend in derive mode using pre-parsed AST for module `\sync'.
+Parameter \RESET_VAL = 1'1
+Generating RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'1
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'1
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'1'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+Parameter \RESET_VAL = 1'0
+Found cached RTLIL representation for module `$paramod\sync\RESET_VAL=1'0'.
+
+14.10. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:     \power_fsm
+Used module:     \pmc_regs
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+
+14.11. Executing AST frontend in derive mode using pre-parsed AST for module `\fault_log'.
+Generating RTLIL representation for module `\fault_log'.
+
+14.12. Executing AST frontend in derive mode using pre-parsed AST for module `\energy_acc'.
+Generating RTLIL representation for module `\energy_acc'.
+Parameter \BITS = 6
+
+14.13. Executing AST frontend in derive mode using pre-parsed AST for module `\timer'.
+Parameter \BITS = 6
+Generating RTLIL representation for module `$paramod\timer\BITS=s32'00000000000000000000000000000110'.
+Parameter \BITS = 7
+
+14.14. Executing AST frontend in derive mode using pre-parsed AST for module `\timer'.
+Parameter \BITS = 7
+Generating RTLIL representation for module `$paramod\timer\BITS=s32'00000000000000000000000000000111'.
+
+14.15. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+
+14.16. Analyzing design hierarchy..
+Top module:  \tt_um_soc_pmc
+Used module:     \power_monitor
+Used module:     \clk_div
+Used module:     \dvfs_ctrl
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000111
+Used module:     \power_fsm
+Used module:         $paramod\timer\BITS=s32'00000000000000000000000000000110
+Used module:     \pmc_regs
+Used module:         \fault_log
+Used module:         \energy_acc
+Used module:     \spi_slave
+Used module:     $paramod\sync\RESET_VAL=1'0
+Used module:     $paramod\sync\RESET_VAL=1'1
+Removing unused module `$abstract\sync'.
+Removing unused module `$abstract\timer'.
+Removing unused module `$abstract\fault_log'.
+Removing unused module `$abstract\energy_acc'.
+Removing unused module `$abstract\power_monitor'.
+Removing unused module `$abstract\spi_slave'.
+Removing unused module `$abstract\clk_div'.
+Removing unused module `$abstract\dvfs_ctrl'.
+Removing unused module `$abstract\power_fsm'.
+Removing unused module `$abstract\pmc_regs'.
+Removing unused module `$abstract\tt_um_soc_pmc'.
+Removed 11 unused modules.
+Renaming module tt_um_soc_pmc to tt_um_soc_pmc.
+
+15. Executing PROC pass (convert processes to netlists).
+
+15.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+15.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15 in module tt_um_soc_pmc.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8 in module tt_um_soc_pmc.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19 in module power_monitor.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281 in module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276 in module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273 in module energy_acc.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268 in module fault_log.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266 in module $paramod\sync\RESET_VAL=1'1.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264 in module $paramod\sync\RESET_VAL=1'0.
+Marked 4 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256 in module spi_slave.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249 in module spi_slave.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248 in module pmc_regs.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246 in module pmc_regs.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166 in module power_fsm.
+Marked 36 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137 in module power_fsm.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135 in module power_fsm.
+Marked 4 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80 in module dvfs_ctrl.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75 in module dvfs_ctrl.
+Marked 20 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60 in module dvfs_ctrl.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51 in module dvfs_ctrl.
+Marked 2 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23 in module clk_div.
+Marked 1 switch rules as full_case in process $proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21 in module clk_div.
+Removed a total of 0 dead cases.
+
+15.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 14 redundant assignments.
+Promoted 9 assignments to connections.
+
+15.4. Executing PROC_INIT pass (extract init attributes).
+
+15.5. Executing PROC_ARST pass (detect async resets in processes).
+
+15.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~105 debug messages>
+
+15.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+     1/1: $0\spi_clr_latch[0:0]
+Creating decoders for process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+     1/2: $0\tick_lo[7:0]
+     2/2: $0\tick_hi[7:0]
+Creating decoders for process `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+     1/2: $2\power_uw[8:0]
+     2/2: $1\power_uw[8:0]
+Creating decoders for process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+     1/1: $0\cnt[6:0]
+Creating decoders for process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+     1/1: $0\cnt[5:0]
+Creating decoders for process `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+     1/1: $0\energy[15:0]
+Creating decoders for process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+     1/2: $0\count[3:0]
+     2/2: $0\last_cause[2:0]
+Creating decoders for process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+     1/2: $0\stable[0:0]
+     2/2: $0\meta[0:0]
+Creating decoders for process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+     1/2: $0\stable[0:0]
+     2/2: $0\meta[0:0]
+Creating decoders for process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+     1/10: $0\wr_en[0:0]
+     2/10: $0\addr[6:0]
+     3/10: $0\rw[0:0]
+     4/10: $0\miso_r[0:0]
+     5/10: $0\tx[7:0]
+     6/10: $0\dat[6:0]
+     7/10: $0\hdr[6:0]
+     8/10: $0\bitcnt[3:0]
+     9/10: $0\wr_data[4:0]
+    10/10: $0\wr_addr[6:0]
+Creating decoders for process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+     1/4: $0\sck_d[0:0]
+     2/4: $0\mosi_s[1:0]
+     3/4: $0\sck_s[1:0]
+     4/4: $0\cs_s[1:0]
+Creating decoders for process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+     1/1: $1\rd_data[7:0]
+Creating decoders for process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+     1/3: $0\fault_clr[0:0]
+     2/3: $0\snap[15:0]
+     3/3: $0\ctrl[3:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+     1/3: $2\tmr_val[5:0]
+     2/3: $1\tmr_load[0:0]
+     3/3: $1\tmr_val[5:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+     1/36: $36\next_state[3:0]
+     2/36: $35\next_state[3:0]
+     3/36: $34\next_state[3:0]
+     4/36: $33\next_state[3:0]
+     5/36: $32\next_state[3:0]
+     6/36: $31\next_state[3:0]
+     7/36: $30\next_state[3:0]
+     8/36: $29\next_state[3:0]
+     9/36: $28\next_state[3:0]
+    10/36: $27\next_state[3:0]
+    11/36: $26\next_state[3:0]
+    12/36: $25\next_state[3:0]
+    13/36: $24\next_state[3:0]
+    14/36: $23\next_state[3:0]
+    15/36: $22\next_state[3:0]
+    16/36: $21\next_state[3:0]
+    17/36: $20\next_state[3:0]
+    18/36: $19\next_state[3:0]
+    19/36: $18\next_state[3:0]
+    20/36: $17\next_state[3:0]
+    21/36: $16\next_state[3:0]
+    22/36: $15\next_state[3:0]
+    23/36: $14\next_state[3:0]
+    24/36: $13\next_state[3:0]
+    25/36: $12\next_state[3:0]
+    26/36: $11\next_state[3:0]
+    27/36: $10\next_state[3:0]
+    28/36: $9\next_state[3:0]
+    29/36: $8\next_state[3:0]
+    30/36: $7\next_state[3:0]
+    31/36: $6\next_state[3:0]
+    32/36: $5\next_state[3:0]
+    33/36: $4\next_state[3:0]
+    34/36: $3\next_state[3:0]
+    35/36: $2\next_state[3:0]
+    36/36: $1\next_state[3:0]
+Creating decoders for process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+     1/1: $0\state[3:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+     1/2: $0\clk_div_code[1:0]
+     2/2: $0\v_code[1:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+     1/1: $1\tmr_val[6:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+     1/20: $20\next_state[3:0]
+     2/20: $19\next_state[3:0]
+     3/20: $18\next_state[3:0]
+     4/20: $17\next_state[3:0]
+     5/20: $16\next_state[3:0]
+     6/20: $15\next_state[3:0]
+     7/20: $14\next_state[3:0]
+     8/20: $13\next_state[3:0]
+     9/20: $12\next_state[3:0]
+    10/20: $11\next_state[3:0]
+    11/20: $10\next_state[3:0]
+    12/20: $9\next_state[3:0]
+    13/20: $8\next_state[3:0]
+    14/20: $7\next_state[3:0]
+    15/20: $6\next_state[3:0]
+    16/20: $5\next_state[3:0]
+    17/20: $4\next_state[3:0]
+    18/20: $3\next_state[3:0]
+    19/20: $2\next_state[3:0]
+    20/20: $1\next_state[3:0]
+Creating decoders for process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+     1/4: $0\state[3:0]
+     2/4: $0\dn_tgt[1:0]
+     3/4: $0\up_tgt[1:0]
+     4/4: $0\fault_flag[0:0]
+Creating decoders for process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+     1/3: $0\cnt[2:0]
+     2/3: $0\clk_out[0:0]
+     3/3: $0\div_cur[1:0]
+Creating decoders for process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+     1/1: $1\div_max[2:0]
+
+15.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\power_monitor.\power_uw' from process `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+No latch inferred for signal `\pmc_regs.\rd_data' from process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+No latch inferred for signal `\power_fsm.\tmr_load' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\tmr_val' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+No latch inferred for signal `\power_fsm.\next_state' from process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_load' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\tmr_val' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+No latch inferred for signal `\dvfs_ctrl.\next_state' from process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+No latch inferred for signal `\clk_div.\div_max' from process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+
+15.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\tt_um_soc_pmc.\spi_clr_latch' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+  created $dff cell `$procdff$1387' with positive edge clock.
+Creating register for signal `\tt_um_soc_pmc.\tick_lo' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+  created $dff cell `$procdff$1388' with positive edge clock.
+Creating register for signal `\tt_um_soc_pmc.\tick_hi' using process `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+  created $dff cell `$procdff$1389' with positive edge clock.
+Creating register for signal `$paramod\timer\BITS=s32'00000000000000000000000000000111.\cnt' using process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+  created $dff cell `$procdff$1390' with positive edge clock.
+Creating register for signal `$paramod\timer\BITS=s32'00000000000000000000000000000110.\cnt' using process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+  created $dff cell `$procdff$1391' with positive edge clock.
+Creating register for signal `\energy_acc.\energy' using process `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+  created $dff cell `$procdff$1392' with positive edge clock.
+Creating register for signal `\fault_log.\last_cause' using process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+  created $dff cell `$procdff$1393' with positive edge clock.
+Creating register for signal `\fault_log.\count' using process `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+  created $dff cell `$procdff$1394' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'1.\meta' using process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+  created $dff cell `$procdff$1395' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'1.\stable' using process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+  created $dff cell `$procdff$1396' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'0.\meta' using process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+  created $dff cell `$procdff$1397' with positive edge clock.
+Creating register for signal `$paramod\sync\RESET_VAL=1'0.\stable' using process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+  created $dff cell `$procdff$1398' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_en' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1399' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_addr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1400' with positive edge clock.
+Creating register for signal `\spi_slave.\wr_data' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1401' with positive edge clock.
+Creating register for signal `\spi_slave.\bitcnt' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1402' with positive edge clock.
+Creating register for signal `\spi_slave.\hdr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1403' with positive edge clock.
+Creating register for signal `\spi_slave.\dat' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1404' with positive edge clock.
+Creating register for signal `\spi_slave.\tx' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1405' with positive edge clock.
+Creating register for signal `\spi_slave.\miso_r' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1406' with positive edge clock.
+Creating register for signal `\spi_slave.\rw' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1407' with positive edge clock.
+Creating register for signal `\spi_slave.\addr' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+  created $dff cell `$procdff$1408' with positive edge clock.
+Creating register for signal `\spi_slave.\cs_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1409' with positive edge clock.
+Creating register for signal `\spi_slave.\sck_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1410' with positive edge clock.
+Creating register for signal `\spi_slave.\mosi_s' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1411' with positive edge clock.
+Creating register for signal `\spi_slave.\sck_d' using process `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+  created $dff cell `$procdff$1412' with positive edge clock.
+Creating register for signal `\pmc_regs.\fault_clr' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1413' with positive edge clock.
+Creating register for signal `\pmc_regs.\ctrl' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1414' with positive edge clock.
+Creating register for signal `\pmc_regs.\snap' using process `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+  created $dff cell `$procdff$1415' with positive edge clock.
+Creating register for signal `\power_fsm.\state' using process `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+  created $dff cell `$procdff$1416' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\v_code' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+  created $dff cell `$procdff$1417' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\clk_div_code' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+  created $dff cell `$procdff$1418' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\state' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1419' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\fault_flag' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1420' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\up_tgt' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1421' with positive edge clock.
+Creating register for signal `\dvfs_ctrl.\dn_tgt' using process `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+  created $dff cell `$procdff$1422' with positive edge clock.
+Creating register for signal `\clk_div.\div_cur' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1423' with positive edge clock.
+Creating register for signal `\clk_div.\clk_out' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1424' with positive edge clock.
+Creating register for signal `\clk_div.\cnt' using process `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+  created $dff cell `$procdff$1425' with positive edge clock.
+
+15.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+15.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+Removing empty process `tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:128$15'.
+Found and cleaned up 2 empty switches in `\tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+Removing empty process `tt_um_soc_pmc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/tt_um_soc_pmc.v:89$8'.
+Found and cleaned up 2 empty switches in `\power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+Removing empty process `power_monitor.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_monitor.v:18$19'.
+Found and cleaned up 3 empty switches in `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+Removing empty process `$paramod\timer\BITS=s32'00000000000000000000000000000111.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$281'.
+Found and cleaned up 3 empty switches in `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+Removing empty process `$paramod\timer\BITS=s32'00000000000000000000000000000110.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/timer.v:16$276'.
+Found and cleaned up 3 empty switches in `\energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+Removing empty process `energy_acc.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/energy_acc.v:18$273'.
+Found and cleaned up 3 empty switches in `\fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+Removing empty process `fault_log.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/fault_log.v:17$268'.
+Found and cleaned up 1 empty switch in `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+Removing empty process `$paramod\sync\RESET_VAL=1'1.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$266'.
+Found and cleaned up 1 empty switch in `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+Removing empty process `$paramod\sync\RESET_VAL=1'0.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/sync.v:16$264'.
+Found and cleaned up 8 empty switches in `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+Removing empty process `spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:62$256'.
+Found and cleaned up 1 empty switch in `\spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+Removing empty process `spi_slave.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/spi_slave.v:28$249'.
+Found and cleaned up 1 empty switch in `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+Removing empty process `pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:86$248'.
+Found and cleaned up 3 empty switches in `\pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+Removing empty process `pmc_regs.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/pmc_regs.v:66$246'.
+Found and cleaned up 2 empty switches in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:212$166'.
+Found and cleaned up 36 empty switches in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:109$137'.
+Found and cleaned up 1 empty switch in `\power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+Removing empty process `power_fsm.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/power_fsm.v:99$135'.
+Found and cleaned up 4 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:173$80'.
+Found and cleaned up 1 empty switch in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:164$75'.
+Found and cleaned up 20 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:93$60'.
+Found and cleaned up 5 empty switches in `\dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+Removing empty process `dvfs_ctrl.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/dvfs_ctrl.v:71$51'.
+Found and cleaned up 2 empty switches in `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+Removing empty process `clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:24$23'.
+Found and cleaned up 1 empty switch in `\clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+Removing empty process `clk_div.$proc$/home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/src/clk_div.v:12$21'.
+Cleaned up 106 empty switches.
+
+15.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module tt_um_soc_pmc.
+<suppressed ~5 debug messages>
+Optimizing module power_monitor.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+<suppressed ~3 debug messages>
+Optimizing module energy_acc.
+Optimizing module fault_log.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\sync\RESET_VAL=1'1.
+<suppressed ~2 debug messages>
+Optimizing module $paramod\sync\RESET_VAL=1'0.
+<suppressed ~2 debug messages>
+Optimizing module spi_slave.
+<suppressed ~14 debug messages>
+Optimizing module pmc_regs.
+<suppressed ~6 debug messages>
+Optimizing module power_fsm.
+<suppressed ~27 debug messages>
+Optimizing module dvfs_ctrl.
+<suppressed ~13 debug messages>
+Optimizing module clk_div.
+<suppressed ~3 debug messages>
+
+16. Executing FLATTEN pass (flatten design).
+Deleting now unused module power_monitor.
+Deleting now unused module $paramod\timer\BITS=s32'00000000000000000000000000000111.
+Deleting now unused module $paramod\timer\BITS=s32'00000000000000000000000000000110.
+Deleting now unused module energy_acc.
+Deleting now unused module fault_log.
+Deleting now unused module $paramod\sync\RESET_VAL=1'1.
+Deleting now unused module $paramod\sync\RESET_VAL=1'0.
+Deleting now unused module spi_slave.
+Deleting now unused module pmc_regs.
+Deleting now unused module power_fsm.
+Deleting now unused module dvfs_ctrl.
+Deleting now unused module clk_div.
+<suppressed ~21 debug messages>
+
+17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \tt_um_soc_pmc..
+Removed 57 unused cells and 603 unused wires.
+<suppressed ~218 debug messages>

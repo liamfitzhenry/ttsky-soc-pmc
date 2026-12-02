@@ -1,0 +1,1 @@
+openroad -exit -no_splash -metrics /home/ubuntu/workspace/56a3b749-84b3-45a0-bb18-e6620314ea79/runs/RUN_2026-12-02_00-00-31/25-openroad-ioplacement/or_metrics_out.json /nix/store/33pw6r3szpqrlxwi0ri36rfq68whzq26-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/openroad/ioplacer.tcl
