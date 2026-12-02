@@ -16,10 +16,7 @@ Visualises the testbench VCD output.
 
 Needs matplotlib (pillow too, if you want --gif).
 
-Things to check against your RTL:
-  * tt: VID1/VID0 are assumed to be uo_out[4]/uo_out[3].
-  * tt: sensor pins are active low (warn_n, crit_n, oc_n), so they are inverted here.
-  * dvfs: the DUT's internals are not in the VCD, so ordering is judged from ports only.
+
 """
 
 import argparse
