@@ -1,56 +1,67 @@
 # Tiny Tapeout project information
 project:
-  title:        ""      # Project title
-  author:       ""      # Your name
+  title:        "SoC Power Management Controller"      # Project title
+  author:       "Liam Fitzhenry"      # Your name
   discord:      ""      # Your discord username, for communication and automatically assigning you a Tapeout role (optional)
-  description:  ""      # One line description of what your project does
+  description:  "Optimizes power efficiency and monitors safety of computing systems"      # One line description of what your project does
   language:     "Verilog" # other examples include SystemVerilog, Amaranth, VHDL, etc
-  clock_hz:     0       # Clock frequency in Hz (or 0 if not applicable)
+  clock_hz:     50000000       # Clock frequency in Hz (or 0 if not applicable)
 
   # How many tiles your design occupies? A single tile is about 167x108 uM.
   tiles: "1x1"          # Valid values: 1x1, 1x2, 2x2, 3x2, 4x2, 6x2 or 8x2
 
   # Your top module name must start with "tt_um_". Make it unique by including your github username:
-  top_module:  "tt_um_example"
+  top_module:  "tt_um_liamfitzhenry_soc_power_management_controller"
 
   # List your project's source files here.
   # Source files must be in ./src and you must list each source file separately, one per line.
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
-    - "project.v"
+    - "clk_div.v"
+    - "dvfs_ctrl.v"
+    - "energy_acc.v"
+    - "fault_log.v"
+    - "pmc_regs.v"
+    - "power_fsm.v"
+    - "power_monitor.v"
+    - "spi_slave.v"
+    - "sync.v"
+    - "tb/regulator_model.v"
+    - "timer.v"
+    - "tt_um_soc_pmc.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
 pinout:
   # Inputs
-  ui[0]: ""
-  ui[1]: ""
-  ui[2]: ""
-  ui[3]: ""
-  ui[4]: ""
-  ui[5]: ""
-  ui[6]: ""
-  ui[7]: ""
+  ui[0]: "PGOOD_IO"
+  ui[1]: "PGOOD_MEMORY"
+  ui[2]: "PGOOD_CORE"
+  ui[3]: "THERM_WARN"
+  ui[4]: "THERM_CRIT"
+  ui[5]: "OC"
+  ui[6]: "VREG_ACK"
+  ui[7]: "FAULT_CLR"
 
   # Outputs
-  uo[0]: ""
-  uo[1]: ""
-  uo[2]: ""
-  uo[3]: ""
-  uo[4]: ""
-  uo[5]: ""
-  uo[6]: ""
-  uo[7]: ""
+  uo[0]: "EN_IO"
+  uo[1]: "EN_MEMORY"
+  uo[2]: "EN_CORE"
+  uo[3]: "V_CODE[0]"
+  uo[4]: "V_CODE[1]"
+  uo[5]: "CLK_OUT"
+  uo[6]: "IN_FAULT"
+  uo[7]: "DVFS_EN"
 
   # Bidirectional pins
-  uio[0]: ""
-  uio[1]: ""
-  uio[2]: ""
-  uio[3]: ""
-  uio[4]: ""
-  uio[5]: ""
-  uio[6]: ""
-  uio[7]: ""
+  uio[0]: "SPI_CS"
+  uio[1]: "SPI_SCK"
+  uio[2]: "SPI_MOSI"
+  uio[3]: "SPI_MISO"
+  uio[4]: "PWR_REQ"
+  uio[5]: "PERF_REQ[0]"
+  uio[6]: "PERF_REQ[1]"
+  uio[7]: "IN_THROTTLED"
 
 # Do not change!
 yaml_version: 6
